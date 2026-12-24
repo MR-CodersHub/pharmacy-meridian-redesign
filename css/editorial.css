@@ -1,0 +1,460 @@
+/* ==========================================================================
+   Pharmacy Meridian — 3D Editorial Commerce & Meridian Flow Motif
+   ========================================================================== */
+
+/* 1. Signature Meridian Flow SVG Connectors */
+.pm-flow-bridge {
+  position: relative;
+  height: 56px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  pointer-events: none;
+  overflow: visible;
+  z-index: 2;
+}
+
+.pm-flow-svg {
+  width: 100%;
+  max-width: 1180px;
+  height: 100%;
+  overflow: visible;
+}
+
+.pm-flow-path {
+  fill: none;
+  stroke: var(--pm-green-mid);
+  stroke-width: 1.5;
+  stroke-opacity: 0.35;
+  stroke-dasharray: 1200;
+  stroke-dashoffset: 1200;
+  transition: stroke-dashoffset 1.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.pm-flow-bridge.in .pm-flow-path,
+.pm-flow-inline.in .pm-flow-path {
+  stroke-dashoffset: 0;
+}
+
+.pm-flow-node {
+  fill: var(--pm-mint-accent);
+  stroke: var(--pm-green-deep);
+  stroke-width: 1.5;
+}
+
+/* 2. Section B: Horizontal Floating Trust Rail */
+.pm-trust-rail-wrap {
+  position: relative;
+  z-index: 4;
+  max-width: 1140px;
+  margin: -48px auto 0;
+  padding: 0 20px;
+}
+
+.pm-trust-rail {
+  background-color: var(--pm-white);
+  border: 1px solid var(--pm-border);
+  border-radius: 999px;
+  padding: 16px 28px;
+  box-shadow: 0 16px 38px rgba(19, 78, 46, 0.08);
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  align-items: center;
+}
+
+.pm-rail-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 4px 16px;
+  position: relative;
+}
+
+.pm-rail-item:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 1px;
+  height: 28px;
+  background-color: var(--pm-border);
+}
+
+.pm-rail-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--pm-mint-bright);
+  border: 1.5px solid var(--pm-green-deep);
+  flex-shrink: 0;
+}
+
+.pm-rail-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background-color: var(--pm-mint-soft);
+  color: var(--pm-green-deep);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+/* 3. Section C: Asymmetric Category Gallery */
+.pm-cat-gallery {
+  padding: 96px 0;
+  background-color: var(--pm-white);
+  position: relative;
+}
+
+.pm-cat-tile-lg {
+  position: relative;
+  display: block;
+  border-radius: 24px;
+  overflow: hidden;
+  min-height: 450px;
+  height: 100%;
+  background-color: var(--pm-green-deep);
+}
+
+.pm-cat-tile-lg img,
+.pm-cat-tile-sm img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.pm-cat-tile-lg:hover img,
+.pm-cat-tile-sm:hover img {
+  transform: scale(1.06);
+}
+
+.pm-cat-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(19, 78, 46, 0.05) 35%, rgba(19, 78, 46, 0.86) 100%);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 28px;
+  color: #FFFFFF;
+}
+
+.pm-cat-tile-sm {
+  position: relative;
+  display: block;
+  border-radius: 20px;
+  overflow: hidden;
+  height: 214px;
+  background-color: var(--pm-neutral);
+  border: 1px solid var(--pm-border);
+}
+
+.pm-cat-float-label {
+  position: absolute;
+  left: 14px;
+  right: 14px;
+  bottom: 14px;
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(8px);
+  border: 1px solid var(--pm-border);
+  border-radius: 14px;
+  padding: 11px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  transition: transform 0.25s ease;
+}
+
+[data-theme="dark"] .pm-cat-float-label {
+  background: rgba(24, 33, 28, 0.92);
+}
+
+.pm-cat-tile-sm:hover .pm-cat-float-label {
+  transform: translateY(-3px);
+}
+
+/* 4. Section D: Magazine-Style Featured Promotional Products */
+.pm-mag-section {
+  padding: 104px 0;
+  position: relative;
+  background-color: var(--pm-warm-white);
+  overflow: hidden;
+}
+
+.pm-mag-backdrop {
+  position: absolute;
+  top: 48px;
+  right: 0;
+  bottom: 48px;
+  width: 72%;
+  background-color: var(--pm-surface-cream);
+  border-top-left-radius: 72px;
+  border-bottom-left-radius: 72px;
+  z-index: 0;
+}
+
+.pm-mag-feature-card {
+  position: relative;
+  background-color: var(--pm-mint-soft);
+  border: 1px solid var(--pm-border);
+  border-radius: 26px;
+  padding: 32px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 20px 44px rgba(19, 78, 46, 0.08);
+}
+
+.pm-mag-img-bleed {
+  width: calc(100% + 28px);
+  margin-left: -14px;
+  margin-top: 22px;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 18px;
+  box-shadow: 0 16px 32px rgba(19, 78, 46, 0.14);
+  transition: transform 0.4s ease;
+}
+
+.pm-mag-feature-card:hover .pm-mag-img-bleed {
+  transform: translateY(-4px) scale(1.015);
+}
+
+.pm-mag-side-card {
+  background-color: var(--pm-white);
+  border: 1px solid var(--pm-border);
+  border-radius: 22px;
+  padding: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  box-shadow: 0 12px 28px rgba(19, 78, 46, 0.06);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.pm-mag-side-card:hover {
+  transform: translateX(4px);
+  box-shadow: 0 16px 36px rgba(19, 78, 46, 0.1);
+}
+
+.pm-mag-side-thumb {
+  width: 148px;
+  height: 148px;
+  border-radius: 16px;
+  object-fit: cover;
+  flex-shrink: 0;
+  margin-right: -8px;
+  box-shadow: 0 10px 24px rgba(19, 78, 46, 0.12);
+}
+
+/* 5. Section F: Full-Width Asymmetric Promotional Stage */
+.pm-stage-promo {
+  position: relative;
+  background: linear-gradient(135deg, #134E2E 0%, #1C5E39 100%);
+  color: #FFFFFF;
+  padding: 96px 0 112px;
+  clip-path: polygon(0 4%, 100% 0, 100% 96%, 0 100%);
+}
+
+.pm-stage-photo {
+  border-radius: 24px;
+  overflow: hidden;
+  aspect-ratio: 4 / 3;
+  box-shadow: 0 28px 56px rgba(0, 0, 0, 0.28);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.pm-stage-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.pm-stage-glass-grid {
+  margin-top: -48px;
+  position: relative;
+  z-index: 3;
+}
+
+.pm-stage-tile {
+  background-color: var(--pm-white);
+  border: 1px solid var(--pm-border);
+  border-radius: 18px;
+  padding: 20px;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  box-shadow: 0 14px 32px rgba(19, 78, 46, 0.08);
+  transition: transform 0.25s ease;
+}
+
+.pm-stage-tile:hover {
+  transform: translateY(-4px);
+}
+
+/* 6. Section G: Staggered Floating Brand Gallery */
+.pm-brand-gallery {
+  padding: 96px 0;
+  background-color: var(--pm-warm-white);
+}
+
+@media (min-width: 992px) {
+  .pm-brand-stagger-down {
+    transform: translateY(22px);
+  }
+}
+
+/* 7. Section H: Connected Bento Benefits Architecture */
+.pm-bento-section {
+  padding: 96px 0;
+  background-color: var(--pm-white);
+  position: relative;
+}
+
+.pm-bento-hero {
+  background: linear-gradient(145deg, var(--pm-mint-soft) 0%, #E2EFE6 100%);
+  border: 1px solid var(--pm-border);
+  border-radius: 24px;
+  padding: 36px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+[data-theme="dark"] .pm-bento-hero {
+  background: linear-gradient(145deg, #1A2E23 0%, #15251C 100%);
+}
+
+.pm-bento-tile {
+  background-color: var(--pm-warm-white);
+  border: 1px solid var(--pm-border);
+  border-radius: 20px;
+  padding: 26px;
+  height: 100%;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.pm-bento-tile:hover {
+  border-color: var(--pm-green-deep);
+  transform: translateY(-3px);
+}
+
+/* 8. Section J: Immersive Overlapping Testimonial Spotlight */
+.pm-spotlight-section {
+  position: relative;
+  padding: 88px 0 96px;
+  background: linear-gradient(180deg, var(--pm-warm-white) 0%, var(--pm-warm-white) 46%, var(--pm-green-deep) 46%, var(--pm-green-deep) 100%);
+}
+
+.pm-spotlight-card {
+  background-color: var(--pm-white);
+  border: 1px solid var(--pm-border);
+  border-radius: 28px;
+  padding: 44px;
+  box-shadow: 0 28px 64px rgba(19, 78, 46, 0.16);
+}
+
+.pm-spotlight-quote {
+  font-family: var(--pm-font-heading);
+  font-size: clamp(1.3rem, 2.3vw, 1.85rem);
+  font-weight: 700;
+  line-height: 1.38;
+  color: var(--pm-charcoal);
+}
+
+/* 9. Scroll Reveal Motion */
+.pm-reveal-up {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.pm-reveal-up.in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.pm-stagger-1 { transition-delay: 0.06s; }
+.pm-stagger-2 { transition-delay: 0.14s; }
+.pm-stagger-3 { transition-delay: 0.22s; }
+.pm-stagger-4 { transition-delay: 0.30s; }
+
+/* Responsive Refinements */
+@media (max-width: 991.98px) {
+  .pm-trust-rail {
+    border-radius: 20px;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+    padding: 18px;
+  }
+
+  .pm-rail-item::after {
+    display: none;
+  }
+
+  .pm-cat-tile-lg {
+    min-height: 320px;
+  }
+
+  .pm-mag-backdrop {
+    width: 100%;
+    border-radius: 32px;
+  }
+
+  .pm-stage-promo {
+    clip-path: none;
+    padding: 64px 0 88px;
+  }
+
+  .pm-spotlight-card {
+    padding: 28px;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .pm-trust-rail {
+    grid-template-columns: 1fr;
+  }
+
+  .pm-mag-img-bleed {
+    width: 100%;
+    margin-left: 0;
+    height: 210px;
+  }
+
+  .pm-mag-side-thumb {
+    width: 100px;
+    height: 100px;
+    margin-right: 0;
+  }
+
+  .pm-cat-gallery,
+  .pm-mag-section,
+  .pm-brand-gallery,
+  .pm-bento-section {
+    padding: 56px 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pm-reveal-up {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+
+  .pm-flow-path {
+    stroke-dashoffset: 0 !important;
+    transition: none !important;
+  }
+}

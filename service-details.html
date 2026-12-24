@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pharmacy Meridian Service Details — Learn how our prescription upload, pharmacist verification, and medicine delivery services work.">
+  <title>Service Details — Pharmacy Meridian</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/editorial.css">
+  <link rel="stylesheet" href="css/service-details.css">
+</head>
+<body>
+
+  <div id="navbar-container"></div>
+
+  <main id="serviceDetailsRoot">
+    <!-- Dynamically populated by js/service-details.js -->
+  </main>
+
+  <div id="footer-container"></div>
+
+  <!-- Cart Offcanvas Drawer -->
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="cartOffcanvas" aria-labelledby="cartOffcanvasLabel">
+    <div class="offcanvas-header border-bottom">
+      <h5 class="offcanvas-title fw-bold d-flex align-items-center gap-2" id="cartOffcanvasLabel">
+        <i class="bi bi-bag" style="color: var(--pm-green-deep);"></i> Your Cart
+      </h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column">
+      <div id="cartItemsList" class="flex-grow-1 overflow-auto"></div>
+      <div class="border-top pt-3 mt-3">
+        <div class="d-flex justify-content-between small mb-2">
+          <span class="text-muted">PRESCRIPTION CHECK:</span>
+          <span id="cartPrescriptionWarning">NOT REQUIRED</span>
+        </div>
+        <div class="d-flex justify-content-between align-items-center mb-3">
+          <span class="fw-semibold">Estimated Total</span>
+          <span class="fs-5 fw-bold" id="cartEstimatedTotal">₹0</span>
+        </div>
+        <button type="button" id="cartCheckoutBtn" class="btn pm-btn-green w-100">
+          Secure Checkout <i class="bi bi-arrow-right"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Prescription Upload Modal -->
+  <div class="modal fade" id="rxUploadModal" tabindex="-1" aria-labelledby="rxUploadModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content rounded-4 border-0 shadow-lg">
+        <div class="modal-header border-bottom">
+          <div>
+            <h5 class="modal-title fw-bold" id="rxUploadModalLabel">Upload Prescription for Home Delivery</h5>
+            <p class="text-muted small mb-0">Licensed pharmacist verification &amp; direct doorstep dispatch.</p>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4">
+          <div id="rxModalFormView">
+            <form id="globalRxForm" class="row g-3">
+              <div class="col-12 col-md-6">
+                <label class="form-label small fw-semibold" for="rxModalName">Full Name *</label>
+                <input type="text" id="rxModalName" class="form-control" placeholder="e.g. Anjali R." required>
+              </div>
+              <div class="col-12 col-md-6">
+                <label class="form-label small fw-semibold" for="rxModalPhone">Phone Number *</label>
+                <input type="tel" id="rxModalPhone" class="form-control" placeholder="+91 98765 43210" required>
+              </div>
+              <div class="col-12">
+                <label class="form-label small fw-semibold" for="rxModalAddress">Delivery Street Address *</label>
+                <input type="text" id="rxModalAddress" class="form-control" placeholder="House/Flat No., Street, Building Name" required>
+              </div>
+              <div class="col-12 col-md-6">
+                <label class="form-label small fw-semibold" for="rxModalCity">City / Neighborhood *</label>
+                <input type="text" id="rxModalCity" class="form-control" placeholder="e.g. Bengaluru" required>
+              </div>
+              <div class="col-12 col-md-6">
+                <label class="form-label small fw-semibold" for="rxModalPincode">Pincode / Zip Code *</label>
+                <input type="text" id="rxModalPincode" class="form-control" placeholder="e.g. 560001" required>
+              </div>
+              <div class="col-12">
+                <label class="form-label small fw-semibold">Attach Prescription Image or PDF *</label>
+                <div id="rxModalDropzone" class="pm-rx-dropzone">
+                  <i class="bi bi-cloud-arrow-up fs-2 d-block mb-1" style="color: var(--pm-green-deep);"></i>
+                  <span id="rxFileLabel" class="fw-semibold d-block" style="color: var(--pm-green-deep);">Click or Drag &amp; Drop Prescription</span>
+                  <span class="small text-muted">JPG, PNG or PDF (Max 10MB)</span>
+                  <input type="file" id="rxModalFile" class="d-none" accept="image/*,.pdf">
+                </div>
+              </div>
+              <div class="col-12">
+                <label class="form-label small fw-semibold" for="rxModalNotes">Medications or Pharmacist Notes</label>
+                <textarea id="rxModalNotes" class="form-control" rows="2" placeholder="Optional notes for the reviewing pharmacist..."></textarea>
+              </div>
+              <div class="col-12 mt-4">
+                <button type="submit" class="btn pm-btn-green w-100">
+                  Submit Order for Home Delivery <i class="bi bi-arrow-right"></i>
+                </button>
+              </div>
+            </form>
+          </div>
+          <div id="rxModalSuccessView" class="d-none text-center py-3">
+            <h4 class="fw-bold mb-2">Prescription Order Submitted!</h4>
+            <p class="text-muted small mx-auto mb-3" style="max-width: 440px;">
+              Our licensed pharmacist is reviewing your prescription. We will contact you at <strong id="rxSuccessPhone"></strong> to confirm medication pricing &amp; dispatch timing.
+            </p>
+            <div class="p-3 rounded-3 bg-light border text-start small mb-4">
+              <div><strong>Delivery Address:</strong> <span id="rxSuccessAddress"></span></div>
+              <div class="mt-1"><strong>Status:</strong> <span class="fw-semibold" style="color: var(--pm-green-deep);">Pharmacist Verification Active</span></div>
+            </div>
+            <button type="button" class="btn pm-btn-green px-4" data-bs-dismiss="modal">Done</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/services-data.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/service-details.js"></script>
+</body>
+</html>

@@ -1,0 +1,1289 @@
+/* ==========================================================================
+   Pharmacy Meridian — Ecommerce Blueprint Design System
+   ========================================================================== */
+
+:root {
+  --pm-green-deep: #134E2E;
+  --pm-green-mid: #1E633D;
+  --pm-mint-soft: #EBF4EE;
+  --pm-mint-accent: #D8EFE0;
+  --pm-mint-bright: #BCE5C8;
+  --pm-warm-white: #FAFAF7;
+  --pm-white: #FFFFFF;
+  --pm-neutral: #F2F5F3;
+  --pm-charcoal: #1F2722;
+  --pm-muted: #647068;
+  --pm-text-dark: var(--pm-charcoal);
+  --pm-text-muted: var(--pm-muted);
+  --pm-border: #E4EAE5;
+
+  --pm-font-heading: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --pm-font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --pm-radius-sm: 10px;
+  --pm-radius-md: 16px;
+  --pm-radius-lg: 22px;
+  --pm-shadow-sm: 0 4px 16px rgba(19, 78, 46, 0.05);
+  --pm-shadow-md: 0 12px 30px rgba(19, 78, 46, 0.08);
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 84px;
+}
+
+body {
+  font-family: var(--pm-font-body);
+  background-color: var(--pm-warm-white);
+  color: var(--pm-charcoal);
+  line-height: 1.6;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--pm-font-heading);
+  color: var(--pm-charcoal);
+  letter-spacing: -0.02em;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: color 0.2s ease, opacity 0.2s ease;
+}
+
+.pm-section {
+  padding: 56px 0;
+}
+
+.pm-section-eyebrow {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--pm-green-mid);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  display: block;
+  margin-bottom: 6px;
+}
+
+.pm-section-heading {
+  font-size: clamp(1.65rem, 2.6vw, 2.15rem);
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.pm-section-sub {
+  color: var(--pm-muted);
+  font-size: 0.95rem;
+  margin-bottom: 0;
+}
+
+/* Buttons */
+.pm-btn-green {
+  background-color: var(--pm-green-deep);
+  color: var(--pm-white);
+  border: 1px solid var(--pm-green-deep);
+  border-radius: 999px;
+  padding: 10px 22px;
+  font-weight: 600;
+  font-size: 0.88rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.pm-btn-green:hover,
+.pm-btn-green:focus {
+  background-color: var(--pm-green-mid);
+  border-color: var(--pm-green-mid);
+  color: var(--pm-white);
+  transform: translateY(-1px);
+}
+
+.pm-btn-mint {
+  background-color: var(--pm-mint-accent);
+  color: var(--pm-green-deep);
+  border: 1px solid var(--pm-mint-bright);
+  border-radius: 999px;
+  padding: 10px 22px;
+  font-weight: 700;
+  font-size: 0.88rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.pm-btn-mint:hover {
+  background-color: var(--pm-mint-bright);
+  color: var(--pm-green-deep);
+  transform: translateY(-1px);
+}
+
+.pm-btn-sm {
+  padding: 7px 15px;
+  font-size: 0.82rem;
+}
+
+.pm-btn-outline-light {
+  background-color: transparent;
+  color: var(--pm-white);
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 999px;
+  padding: 10px 22px;
+  font-weight: 600;
+  font-size: 0.88rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.pm-btn-outline-light:hover {
+  background-color: rgba(255, 255, 255, 0.14);
+  color: var(--pm-white);
+}
+
+/* ==========================================================================
+   Section 01-03: Announcement Bar, Main Navbar & Secondary Category Nav
+   ========================================================================== */
+.pm-announce-bar {
+  background-color: var(--pm-mint-soft);
+  color: var(--pm-green-deep);
+  border-bottom: 1px solid var(--pm-border);
+  font-size: 0.76rem;
+  font-weight: 600;
+  padding: 6px 0;
+}
+
+.pm-main-header {
+  background-color: var(--pm-green-deep);
+  position: sticky;
+  top: 0;
+  z-index: 1030;
+  box-shadow: var(--pm-shadow-sm);
+  transition: box-shadow 0.25s ease, background-color 0.25s ease;
+}
+
+.pm-main-header.scrolled {
+  box-shadow: 0 10px 28px rgba(19, 78, 46, 0.22);
+}
+
+.pm-logo {
+  color: var(--pm-white);
+  font-family: var(--pm-font-heading);
+  font-size: 1.15rem;
+  letter-spacing: -0.02em;
+}
+
+.pm-logo:hover {
+  color: var(--pm-white);
+}
+
+.pm-logo-dark {
+  color: var(--pm-charcoal);
+}
+
+.pm-logo-dark:hover {
+  color: var(--pm-green-deep);
+}
+
+.pm-logo-mark {
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  background-color: var(--pm-mint-accent);
+  color: var(--pm-green-deep);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.pm-nav-item {
+  color: rgba(255, 255, 255, 0.88) !important;
+  font-size: 0.86rem;
+  font-weight: 500;
+  padding: 6px 10px !important;
+  border-radius: 6px;
+}
+
+.pm-nav-item:hover,
+.pm-nav-item.active {
+  color: var(--pm-white) !important;
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.pm-hdr-search {
+  background-color: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  color: rgba(255, 255, 255, 0.85);
+  border-radius: 999px;
+  padding: 6px 14px;
+  font-size: 0.82rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.pm-hdr-search:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  color: var(--pm-white);
+}
+
+.pm-hdr-icon-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background-color: rgba(255, 255, 255, 0.08);
+  color: var(--pm-white);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.95rem;
+  transition: background-color 0.2s ease;
+}
+
+.pm-hdr-icon-btn:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  color: var(--pm-white);
+}
+
+.pm-cart-badge {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  min-width: 17px;
+  height: 17px;
+  padding: 0 4px;
+  border-radius: 999px;
+  background-color: var(--pm-mint-accent);
+  color: var(--pm-green-deep);
+  font-size: 0.65rem;
+  font-weight: 800;
+  display: none;
+  align-items: center;
+  justify-content: center;
+}
+
+.pm-cart-badge.visible {
+  display: inline-flex;
+}
+
+.pm-dropdown-menu {
+  border: 1px solid var(--pm-border);
+  border-radius: var(--pm-radius-sm);
+  box-shadow: var(--pm-shadow-md);
+  padding: 6px;
+  min-width: 220px;
+}
+
+.pm-dropdown-menu .dropdown-item {
+  border-radius: 7px;
+  font-size: 0.86rem;
+  padding: 8px 12px;
+}
+
+.pm-dropdown-menu .dropdown-item:hover {
+  background-color: var(--pm-mint-soft);
+  color: var(--pm-green-deep);
+}
+
+/* Secondary Category Navigation */
+.pm-subnav {
+  background-color: var(--pm-white);
+  border-bottom: 1px solid var(--pm-border);
+  padding: 10px 0;
+}
+
+.pm-subnav-scroll {
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.pm-subnav-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.pm-subnav-all {
+  font-size: 0.83rem;
+  font-weight: 700;
+  color: var(--pm-green-deep);
+  white-space: nowrap;
+}
+
+.pm-subnav-link {
+  font-size: 0.83rem;
+  font-weight: 500;
+  color: var(--pm-muted);
+  white-space: nowrap;
+}
+
+.pm-subnav-link:hover {
+  color: var(--pm-green-deep);
+}
+
+.pm-subnav-highlight {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--pm-green-deep);
+  background-color: var(--pm-mint-soft);
+  padding: 4px 12px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+/* ==========================================================================
+   Section 04: Centered Hero Banner with Large Left & Right Product Framing
+   ========================================================================== */
+.pm-hero-section {
+  padding: 20px 0 0;
+}
+
+.pm-hero-banner {
+  background: radial-gradient(circle at 50% 42%, #237347 0%, #134E2E 78%);
+  border-radius: 26px;
+  color: var(--pm-white);
+  position: relative;
+  overflow: hidden;
+  min-height: 520px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 64px 24px 124px;
+}
+
+.pm-hero-curve {
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  width: 100%;
+  height: 68px;
+  z-index: 3;
+  pointer-events: none;
+  fill: var(--pm-warm-white);
+}
+
+.pm-hero-side-img {
+  position: absolute;
+  bottom: 0;
+  width: 40%;
+  max-width: 580px;
+  height: 100%;
+  object-fit: cover;
+  object-position: center bottom;
+  pointer-events: none;
+  opacity: 0.98;
+}
+
+.pm-hero-side-left {
+  left: -20px;
+  mask-image: linear-gradient(to right, rgba(0, 0, 0, 1) 68%, rgba(0, 0, 0, 0) 100%), linear-gradient(to top, rgba(0, 0, 0, 1) 82%, rgba(0, 0, 0, 0) 100%);
+  mask-composite: intersect;
+  -webkit-mask-image: linear-gradient(to right, rgba(0, 0, 0, 1) 68%, rgba(0, 0, 0, 0) 100%);
+}
+
+.pm-hero-side-right {
+  right: -20px;
+  mask-image: linear-gradient(to left, rgba(0, 0, 0, 1) 68%, rgba(0, 0, 0, 0) 100%), linear-gradient(to top, rgba(0, 0, 0, 1) 82%, rgba(0, 0, 0, 0) 100%);
+  mask-composite: intersect;
+  -webkit-mask-image: linear-gradient(to left, rgba(0, 0, 0, 1) 68%, rgba(0, 0, 0, 0) 100%);
+}
+
+.pm-hero-center {
+  position: relative;
+  z-index: 2;
+  max-width: 580px;
+  text-align: center;
+}
+
+.pm-hero-kicker-wrap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.pm-hero-kicker-line {
+  width: 42px;
+  height: 1px;
+  background-color: rgba(255, 255, 255, 0.35);
+}
+
+.pm-hero-kicker {
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--pm-mint-bright);
+  display: inline-block;
+}
+
+.pm-hero-heading {
+  color: var(--pm-white);
+  font-size: clamp(2.15rem, 3.8vw, 3.15rem);
+  font-weight: 700;
+  line-height: 1.14;
+  margin-bottom: 16px;
+}
+
+.pm-hero-text {
+  color: rgba(255, 255, 255, 0.88);
+  font-size: 1.02rem;
+  margin-bottom: 28px;
+}
+
+/* ==========================================================================
+   Section 05: Pharmacy Benefits / Trust Strip (Nested in Hero Curve)
+   ========================================================================== */
+.pm-trust-strip-wrap {
+  position: relative;
+  z-index: 4;
+  max-width: 1120px;
+  margin: -48px auto 0;
+  padding: 0 24px;
+}
+
+.pm-trust-strip {
+  background-color: transparent;
+  padding: 14px 12px 6px;
+}
+
+@media (min-width: 992px) {
+  .pm-trust-strip .col-lg-3:not(:last-child) .pm-trust-strip-item {
+    border-right: 1px solid var(--pm-border);
+    padding-right: 16px;
+  }
+}
+
+.pm-trust-strip-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.pm-trust-strip-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  background-color: var(--pm-mint-soft);
+  color: var(--pm-green-deep);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.15rem;
+  flex-shrink: 0;
+}
+
+/* ==========================================================================
+   Section 06: Popular Categories (Compact 6-Card Row)
+   ========================================================================== */
+.pm-pop-cat-card {
+  display: block;
+  text-align: center;
+  transition: transform 0.22s ease;
+}
+
+.pm-pop-cat-card:hover {
+  transform: translateY(-4px);
+}
+
+.pm-pop-cat-tile {
+  aspect-ratio: 1 / 1;
+  border-radius: var(--pm-radius-md);
+  background-color: var(--pm-neutral);
+  border: 1px solid var(--pm-border);
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+
+.pm-pop-cat-tile img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+
+.pm-pop-cat-card:hover .pm-pop-cat-tile img {
+  transform: scale(1.06);
+}
+
+.pm-pop-cat-name {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--pm-charcoal);
+}
+
+/* ==========================================================================
+   Section 07: Featured Promotional Product Cards (Asymmetric Grid)
+   ========================================================================== */
+.pm-promo-card {
+  border-radius: var(--pm-radius-md);
+  border: 1px solid var(--pm-border);
+  overflow: hidden;
+  padding: 28px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.pm-promo-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--pm-shadow-md);
+}
+
+.pm-promo-card-mint {
+  background-color: var(--pm-mint-soft);
+}
+
+.pm-promo-card-cream {
+  background-color: #F4F1EA;
+}
+
+.pm-promo-card-sage {
+  background-color: #E8F0EC;
+}
+
+.pm-promo-badge {
+  display: inline-block;
+  width: fit-content;
+  background-color: var(--pm-green-deep);
+  color: var(--pm-white);
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 12px;
+}
+
+.pm-promo-img-lg {
+  width: 100%;
+  max-height: 250px;
+  object-fit: cover;
+  border-radius: var(--pm-radius-sm);
+  margin-top: 18px;
+}
+
+.pm-promo-img-sm {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: var(--pm-radius-sm);
+  flex-shrink: 0;
+}
+
+/* ==========================================================================
+   Section 08: Popular Products (4-Column Ecommerce Grid)
+   ========================================================================== */
+.pm-prod-card {
+  background-color: var(--pm-white);
+  border: 1px solid var(--pm-border);
+  border-radius: var(--pm-radius-md);
+  overflow: hidden;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.pm-prod-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--pm-shadow-md);
+}
+
+.pm-prod-img {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  background-color: var(--pm-neutral);
+  overflow: hidden;
+}
+
+.pm-prod-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: relative;
+  z-index: 1;
+  transition: transform 0.35s ease;
+}
+
+.pm-prod-card:hover .pm-prod-img img {
+  transform: scale(1.04);
+}
+
+.pm-rx-pill {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  z-index: 3;
+  font-size: 0.66rem;
+  font-weight: 700;
+  padding: 3px 9px;
+  border-radius: 999px;
+}
+
+.pm-rx-pill.otc {
+  background-color: var(--pm-white);
+  color: var(--pm-green-deep);
+  border: 1px solid var(--pm-border);
+}
+
+.pm-rx-pill.rx {
+  background-color: var(--pm-green-deep);
+  color: var(--pm-white);
+}
+
+.pm-wish-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 3;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1px solid var(--pm-border);
+  background-color: rgba(255, 255, 255, 0.94);
+  color: var(--pm-muted);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.pm-wish-btn:hover,
+.pm-wish-btn.active {
+  color: #c83232;
+}
+
+.pm-prod-body {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.pm-prod-cat {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--pm-green-mid);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 4px;
+}
+
+.pm-prod-title {
+  font-size: 0.96rem;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.pm-prod-price-row {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.pm-prod-price {
+  font-family: var(--pm-font-heading);
+  font-size: 1.08rem;
+  font-weight: 700;
+  color: var(--pm-charcoal);
+}
+
+.pm-prod-unit {
+  font-size: 0.72rem;
+  color: var(--pm-muted);
+}
+
+.pm-add-cart-full {
+  margin-top: auto;
+  width: 100%;
+  background-color: var(--pm-mint-soft);
+  color: var(--pm-green-deep);
+  border: 1px solid var(--pm-mint-bright);
+  border-radius: 999px;
+  padding: 8px 14px;
+  font-size: 0.84rem;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.pm-add-cart-full:hover {
+  background-color: var(--pm-green-deep);
+  border-color: var(--pm-green-deep);
+  color: var(--pm-white);
+}
+
+/* ==========================================================================
+   Section 09: Featured Offers / Care Highlights (4 Horizontal Tiles)
+   ========================================================================== */
+.pm-offer-tile {
+  border-radius: var(--pm-radius-md);
+  border: 1px solid var(--pm-border);
+  padding: 20px;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.pm-offer-tile-1 { background-color: #EBF4EE; }
+.pm-offer-tile-2 { background-color: #F4F1EA; }
+.pm-offer-tile-3 { background-color: #EEF2F5; }
+.pm-offer-tile-4 { background-color: #F2EEF4; }
+
+.pm-offer-img {
+  width: 72px;
+  height: 72px;
+  border-radius: 12px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+/* ==========================================================================
+   Section 10: Shop by Brands / Healthcare Partners
+   ========================================================================== */
+.pm-brand-card {
+  background: linear-gradient(160deg, var(--pm-green-deep) 0%, var(--pm-green-mid) 100%);
+  color: var(--pm-white);
+  border-radius: var(--pm-radius-md);
+  overflow: hidden;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.pm-brand-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--pm-shadow-md);
+}
+
+.pm-brand-card-img {
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background-color: var(--pm-white);
+}
+
+.pm-brand-card-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.92;
+}
+
+.pm-brand-card-name {
+  padding: 16px;
+  text-align: center;
+  font-family: var(--pm-font-heading);
+  font-weight: 700;
+  font-size: 1.05rem;
+  letter-spacing: -0.01em;
+}
+
+/* ==========================================================================
+   Section 11: Why Choose Pharmacy Meridian? (4 Compact Cards)
+   ========================================================================== */
+.pm-why-card {
+  border-radius: var(--pm-radius-md);
+  border: 1px solid var(--pm-border);
+  padding: 20px;
+  height: 100%;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.pm-why-1 { background-color: #F4F1EA; }
+.pm-why-2 { background-color: #EBF4EE; }
+.pm-why-3 { background-color: #EEF2F5; }
+.pm-why-4 { background-color: #F3EEF2; }
+
+.pm-why-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 9px;
+  background-color: var(--pm-white);
+  color: var(--pm-green-deep);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow: var(--pm-shadow-sm);
+}
+
+/* ==========================================================================
+   Section 12: Wide Customer Testimonial Banner
+   ========================================================================== */
+.pm-testimonial-banner {
+  background: linear-gradient(135deg, #134E2E 0%, #1E633D 100%);
+  color: var(--pm-white);
+  border-radius: var(--pm-radius-lg);
+  overflow: hidden;
+  padding: 40px;
+}
+
+.pm-testimonial-banner blockquote {
+  font-family: var(--pm-font-heading);
+  font-size: clamp(1.18rem, 2vw, 1.48rem);
+  font-weight: 600;
+  line-height: 1.45;
+  margin-bottom: 14px;
+}
+
+.pm-testimonial-img {
+  border-radius: var(--pm-radius-md);
+  overflow: hidden;
+  aspect-ratio: 16 / 10;
+}
+
+.pm-testimonial-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ==========================================================================
+   Section 13: Health & Wellness Journal
+   ========================================================================== */
+.pm-journal-card {
+  background-color: var(--pm-white);
+  border: 1px solid var(--pm-border);
+  border-radius: var(--pm-radius-md);
+  overflow: hidden;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.pm-journal-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--pm-shadow-md);
+}
+
+.pm-journal-img {
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+}
+
+.pm-journal-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.pm-journal-body {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.pm-journal-cat {
+  display: inline-block;
+  width: fit-content;
+  background-color: var(--pm-mint-soft);
+  color: var(--pm-green-deep);
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 3px 10px;
+  border-radius: 999px;
+  margin-bottom: 10px;
+}
+
+/* ==========================================================================
+   Section 14: FAQ Accordion
+   ========================================================================== */
+.pm-accordion .accordion-item {
+  background-color: var(--pm-white);
+  border: 1px solid var(--pm-border);
+  border-radius: var(--pm-radius-sm) !important;
+  margin-bottom: 10px;
+  overflow: hidden;
+}
+
+.pm-accordion .accordion-button {
+  background-color: var(--pm-white);
+  color: var(--pm-charcoal);
+  font-family: var(--pm-font-heading);
+  font-weight: 600;
+  font-size: 0.95rem;
+  padding: 16px 20px;
+  box-shadow: none;
+}
+
+.pm-accordion .accordion-button:not(.collapsed) {
+  background-color: var(--pm-mint-soft);
+  color: var(--pm-green-deep);
+}
+
+/* ==========================================================================
+   Section 15: Reusable Footer
+   ========================================================================== */
+.pm-footer {
+  background-color: var(--pm-white);
+  border-top: 1px solid var(--pm-border);
+  padding: 56px 0 28px;
+}
+
+.pm-footer-divider {
+  border-bottom: 1px solid var(--pm-border);
+}
+
+.pm-footer-intro {
+  color: var(--pm-muted);
+  font-size: 0.88rem;
+  max-width: 310px;
+}
+
+.pm-social-link {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid var(--pm-border);
+  color: var(--pm-charcoal);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pm-social-link:hover {
+  border-color: var(--pm-green-deep);
+  color: var(--pm-green-deep);
+}
+
+.pm-footer-title {
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 12px;
+}
+
+.pm-footer-list li {
+  margin-bottom: 8px;
+}
+
+.pm-footer-list a,
+.pm-footer-meta {
+  font-size: 0.86rem;
+  color: var(--pm-muted);
+}
+
+.pm-footer-list a:hover {
+  color: var(--pm-green-deep);
+}
+
+.pm-footer-bottom {
+  font-size: 0.76rem;
+  color: var(--pm-muted);
+}
+
+[data-theme="dark"] {
+  --pm-warm-white: #0B110E;
+  --pm-white: #141F19;
+  --pm-neutral: #1B2921;
+  --pm-mint-soft: #173023;
+  --pm-mint-accent: #224433;
+  --pm-mint-bright: #8BE0AA;
+  --pm-charcoal: #EFF4F0;
+  --pm-muted: #A9B7AE;
+  --pm-text-dark: #EFF4F0;
+  --pm-text-muted: #A9B7AE;
+  --pm-border: #2C3E34;
+}
+
+/* Dark Theme: High-Contrast Buttons & Interactive Pills */
+[data-theme="dark"] .pm-btn-green {
+  background-color: #247849;
+  border-color: #2E925A;
+  color: #FFFFFF;
+}
+
+[data-theme="dark"] .pm-btn-green:hover,
+[data-theme="dark"] .pm-btn-green:focus {
+  background-color: #2E925A;
+  border-color: #3CAE6E;
+  color: #FFFFFF;
+}
+
+[data-theme="dark"] .pm-btn-mint {
+  background-color: #8BE0AA;
+  border-color: #8BE0AA;
+  color: #0B2818;
+}
+
+[data-theme="dark"] .pm-btn-mint:hover {
+  background-color: #A3E8BC;
+  color: #0B2818;
+}
+
+[data-theme="dark"] .btn-outline-secondary {
+  color: #D6E2DA;
+  border-color: #3B4D43;
+}
+
+[data-theme="dark"] .btn-outline-secondary:hover,
+[data-theme="dark"] .btn-outline-secondary:focus {
+  background-color: #24332B;
+  border-color: #5AC98A;
+  color: #FFFFFF;
+}
+
+[data-theme="dark"] .pm-add-cart-full {
+  background-color: #1F392B;
+  color: #8CE2AC;
+  border-color: #346B4C;
+}
+
+[data-theme="dark"] .pm-add-cart-full:hover {
+  background-color: #247849;
+  border-color: #2E925A;
+  color: #FFFFFF;
+}
+
+/* Dark Theme: High-Contrast Green Text, Prices, Icons & Active Badges */
+[data-theme="dark"] .pm-section-eyebrow,
+[data-theme="dark"] .pm-prod-cat,
+[data-theme="dark"] .pm-prod-price,
+[data-theme="dark"] .pm-rail-icon,
+[data-theme="dark"] .pm-benefit-icon,
+[data-theme="dark"] .pm-trust-icon,
+[data-theme="dark"] .pm-why-icon,
+[data-theme="dark"] .pm-contact-icon,
+[data-theme="dark"] .pm-info-icon,
+[data-theme="dark"] .pm-blog-read-link,
+[data-theme="dark"] .pm-hh-read-link,
+[data-theme="dark"] .pm-hh-panel-cat,
+[data-theme="dark"] .pm-hh-markers strong,
+[data-theme="dark"] .pm-srv-node-icon,
+[data-theme="dark"] .pm-srv-node-num,
+[data-theme="dark"] .pm-approach-num,
+[data-theme="dark"] .pm-nav-item.active,
+[data-theme="dark"] .pm-nav-item:hover,
+[data-theme="dark"] .pm-dropdown-item:hover,
+[data-theme="dark"] .pm-inline-link,
+[data-theme="dark"] .pm-rx-pill.otc,
+[data-theme="dark"] .pm-cat-prod-card .pm-prod-title a:hover,
+[data-theme="dark"] .pm-article-card h3 a:hover,
+[data-theme="dark"] [style*="color: var(--pm-green-deep)"],
+[data-theme="dark"] [style*="color:var(--pm-green-deep)"],
+[data-theme="dark"] [style*="color: var(--pm-green-mid)"] {
+  color: #7EE0A3 !important;
+}
+
+[data-theme="dark"] .pm-rx-pill.rx,
+[data-theme="dark"] .pm-promo-badge,
+[data-theme="dark"] .pm-explorer-tab.active,
+[data-theme="dark"] .pm-topic-pill.active,
+[data-theme="dark"] .pm-srv-num-badge,
+[data-theme="dark"] .pm-hh-panel-num,
+[data-theme="dark"] .pm-srv-stage-node.active .pm-srv-node-num,
+[data-theme="dark"] .pm-approach-num,
+[data-theme="dark"] .pm-cart-badge,
+[data-theme="dark"] .pm-wish-badge {
+  background-color: #247849 !important;
+  border-color: #2E925A !important;
+  color: #FFFFFF !important;
+}
+
+[data-theme="dark"] .pm-subnav-highlight,
+[data-theme="dark"] .pm-journal-cat,
+[data-theme="dark"] .pm-demo-pill,
+[data-theme="dark"] .pm-connected-num,
+[data-theme="dark"] .pm-accordion .accordion-button:not(.collapsed) {
+  background-color: #1F392B !important;
+  color: #8BE0AA !important;
+}
+
+[data-theme="dark"] .pm-subnav-link:hover {
+  color: #7EE0A3 !important;
+}
+
+[data-theme="dark"] .pm-rail-icon,
+[data-theme="dark"] .pm-srv-node-icon {
+  background-color: rgba(126, 224, 163, 0.14);
+}
+
+[data-theme="dark"] .pm-announce-bar {
+  background-color: #0D3821;
+  color: #D8EFE0;
+}
+
+[data-theme="dark"] .pm-promo-card-mint { background-color: #1A2E23; }
+[data-theme="dark"] .pm-promo-card-cream { background-color: #22251E; }
+[data-theme="dark"] .pm-promo-card-sage { background-color: #1A2923; }
+[data-theme="dark"] .pm-offer-tile-1 { background-color: #1A2E23; }
+[data-theme="dark"] .pm-offer-tile-2 { background-color: #22251E; }
+[data-theme="dark"] .pm-offer-tile-3 { background-color: #1B262C; }
+[data-theme="dark"] .pm-offer-tile-4 { background-color: #251E28; }
+[data-theme="dark"] .pm-why-1 { background-color: #22251E; }
+[data-theme="dark"] .pm-why-2 { background-color: #1A2E23; }
+[data-theme="dark"] .pm-why-3 { background-color: #1B262C; }
+[data-theme="dark"] .pm-why-4 { background-color: #251E28; }
+
+[data-theme="dark"] .pm-why-icon,
+[data-theme="dark"] .pm-rx-pill.otc,
+[data-theme="dark"] .pm-wish-btn,
+[data-theme="dark"] .modal-content,
+[data-theme="dark"] .offcanvas,
+[data-theme="dark"] .pm-dropdown-menu,
+[data-theme="dark"] .accordion-item,
+[data-theme="dark"] .accordion-button {
+  background-color: var(--pm-white);
+  color: var(--pm-charcoal);
+  border-color: var(--pm-border);
+}
+
+[data-theme="dark"] .accordion-button::after {
+  filter: invert(1) brightness(1.4);
+}
+
+[data-theme="dark"] .bg-white {
+  background-color: var(--pm-white) !important;
+}
+
+[data-theme="dark"] .bg-light {
+  background-color: var(--pm-neutral) !important;
+}
+
+[data-theme="dark"] .form-control,
+[data-theme="dark"] .form-select,
+[data-theme="dark"] .input-group-text {
+  background-color: var(--pm-neutral);
+  color: var(--pm-charcoal);
+  border-color: var(--pm-border);
+}
+
+[data-theme="dark"] .form-control::placeholder {
+  color: #8A9990;
+}
+
+[data-theme="dark"] .btn-close {
+  filter: invert(1);
+}
+
+[data-theme="dark"] .text-muted {
+  color: var(--pm-muted) !important;
+}
+
+[data-theme="dark"] .pm-toast {
+  background-color: #1F2A24;
+  color: #EFF4F0;
+  border: 1px solid #2C3C33;
+  border-left: 3px solid #8BE0AA;
+}
+
+/* Dark Theme: Header, Navbar, Logo, Hero, Brand Cards & Testimonial Banner */
+[data-theme="dark"] .pm-logo,
+[data-theme="dark"] .pm-logo:hover,
+[data-theme="dark"] .pm-nav-item:hover,
+[data-theme="dark"] .pm-nav-item.active,
+[data-theme="dark"] .pm-hdr-search:hover,
+[data-theme="dark"] .pm-hdr-icon-btn,
+[data-theme="dark"] .pm-hdr-icon-btn:hover,
+[data-theme="dark"] .pm-btn-outline-light,
+[data-theme="dark"] .pm-hero-banner,
+[data-theme="dark"] .pm-hero-heading,
+[data-theme="dark"] .pm-brand-card,
+[data-theme="dark"] .pm-brand-card-name,
+[data-theme="dark"] .pm-testimonial-banner,
+[data-theme="dark"] .pm-testimonial-banner blockquote,
+[data-theme="dark"] .pm-footer,
+[data-theme="dark"] .pm-footer h6 {
+  color: #FFFFFF !important;
+}
+
+[data-theme="dark"] .pm-logo-mark {
+  background-color: #8BE0AA;
+  color: #0E3A22;
+}
+
+[data-theme="dark"] .pm-hdr-icon-btn {
+  border-color: rgba(255, 255, 255, 0.32);
+  background-color: rgba(255, 255, 255, 0.12);
+}
+
+[data-theme="dark"] .pm-hdr-icon-btn:hover {
+  background-color: rgba(255, 255, 255, 0.24);
+}
+
+/* Dark Theme: Meridian Flow & Section Boundary SVG Lines and Nodes */
+[data-theme="dark"] .pm-flow-path,
+[data-theme="dark"] .pm-cat-top-line-a,
+[data-theme="dark"] .pm-cat-bottom-line,
+[data-theme="dark"] .pm-srv-path-draw {
+  stroke: rgba(126, 224, 163, 0.55) !important;
+}
+
+[data-theme="dark"] .pm-cat-top-line-b,
+[data-theme="dark"] .pm-kvc-line,
+[data-theme="dark"] .pm-srv-conn-line,
+[data-theme="dark"] .pm-srv-path-base {
+  stroke: rgba(126, 224, 163, 0.28) !important;
+}
+
+[data-theme="dark"] .pm-flow-node,
+[data-theme="dark"] .pm-cat-node,
+[data-theme="dark"] .pm-kvc-marker {
+  fill: #7EE0A3 !important;
+  stroke: #247849 !important;
+}
+
+/* Utilities */
+.pm-rx-dropzone {
+  border: 1.5px dashed #b9c5be;
+  border-radius: var(--pm-radius-sm);
+  padding: 22px 16px;
+  text-align: center;
+  background-color: var(--pm-neutral);
+  cursor: pointer;
+}
+
+.pm-rx-dropzone:hover,
+.pm-rx-dropzone.dragover {
+  border-color: var(--pm-green-deep);
+  background-color: var(--pm-mint-soft);
+}
+
+.pm-toast-container {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 1080;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.pm-toast {
+  background-color: var(--pm-charcoal);
+  color: var(--pm-white);
+  padding: 12px 18px;
+  border-radius: var(--pm-radius-sm);
+  border-left: 3px solid var(--pm-mint-bright);
+  box-shadow: var(--pm-shadow-md);
+  font-size: 0.86rem;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}

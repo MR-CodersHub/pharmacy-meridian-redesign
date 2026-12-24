@@ -1,0 +1,598 @@
+/* ==========================================================================
+   Pharmacy Meridian — Categories Page Styles (Reuses Home1 Design Tokens)
+   ========================================================================== */
+
+/* 1. Section 01: Meridian – Kinetic Visual Canvas Hero */
+.pm-cat-hero {
+  position: relative;
+  background-color: var(--pm-warm-white);
+  padding: 56px 0 92px;
+  overflow: hidden;
+}
+
+.pm-kvc-bg-silhouette {
+  position: absolute;
+  top: -6%;
+  right: -8%;
+  width: 60%;
+  height: 102%;
+  background: radial-gradient(circle at 42% 45%, #DFEEE4 0%, var(--pm-surface-mint) 56%, rgba(250, 250, 247, 0) 80%);
+  border-radius: 320px 64px 220px 140px;
+  z-index: 0;
+  pointer-events: none;
+  animation: pmKvcBgDrift 16s ease-in-out infinite alternate;
+}
+
+[data-theme="dark"] .pm-kvc-bg-silhouette {
+  background: radial-gradient(circle at 42% 45%, #192C21 0%, #132119 58%, rgba(18, 28, 22, 0) 80%);
+}
+
+.pm-kvc-editorial {
+  padding: 16px 0;
+}
+
+.pm-cat-hero-title {
+  font-size: clamp(2.1rem, 3.4vw, 2.95rem);
+  font-weight: 700;
+  line-height: 1.13;
+  letter-spacing: -0.015em;
+  margin-bottom: 18px;
+}
+
+/* Sculptural 6-Layer Photographic Canvas */
+.pm-kvc-canvas {
+  position: relative;
+  width: 100%;
+  max-width: 680px;
+  height: 510px;
+  margin-left: auto;
+  animation: pmKvcCanvasReveal 0.95s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.pm-kvc-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.pm-kvc-line {
+  stroke: rgba(19, 78, 46, 0.24);
+  stroke-width: 1.5;
+  stroke-dasharray: 1600;
+  stroke-dashoffset: 1600;
+  animation: pmKvcStrokeDraw 1.8s cubic-bezier(0.22, 1, 0.36, 1) 0.25s forwards;
+}
+
+.pm-kvc-marker {
+  fill: var(--pm-mint-bright);
+  stroke: var(--pm-green-deep);
+  stroke-width: 1.8;
+}
+
+.pm-kvc-tile {
+  position: absolute;
+  display: block;
+  overflow: hidden;
+  border: 3px solid var(--pm-white);
+  box-shadow: 0 22px 48px rgba(19, 78, 46, 0.14);
+  background: var(--pm-surface-mint);
+  transition: transform 0.36s cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 0.36s ease,
+              border-color 0.3s ease,
+              z-index 0s;
+}
+
+.pm-kvc-tile img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1), filter 0.35s ease;
+}
+
+.pm-kvc-tile:hover,
+.pm-kvc-tile:focus-visible {
+  z-index: 10 !important;
+  transform: scale(1.045) translateY(-4px) !important;
+  border-color: var(--pm-green-deep);
+  box-shadow: 0 28px 60px rgba(19, 78, 46, 0.24);
+  outline: none;
+}
+
+.pm-kvc-tile:hover img,
+.pm-kvc-tile:focus-visible img {
+  transform: scale(1.06);
+}
+
+/* 1. Pain & Fever Relief — Central Arched Window */
+.pm-kvc-1 {
+  top: 48px;
+  left: 24%;
+  width: 44%;
+  height: 68%;
+  border-radius: 170px 170px 32px 32px;
+  z-index: 3;
+  animation: pmKvcLayerIn 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.12s both;
+}
+
+/* 2. Heart & Blood Pressure — Top-Left Curved Mask */
+.pm-kvc-2 {
+  top: 12px;
+  left: 2%;
+  width: 31%;
+  height: 41%;
+  border-radius: 110px 28px 96px 28px;
+  z-index: 4;
+  animation: pmKvcLayerIn 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.22s both;
+}
+
+/* 3. Vitamins & Wellness — Right Flowing Ribbon Segment */
+.pm-kvc-3 {
+  top: 146px;
+  right: 0;
+  width: 30%;
+  height: 55%;
+  border-radius: 120px 28px 120px 28px;
+  z-index: 2;
+  animation: pmKvcLayerIn 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.3s both;
+}
+
+/* 4. Baby & Maternal Care — Foreground Extending Oval */
+.pm-kvc-4 {
+  bottom: -26px;
+  left: 41%;
+  width: 35%;
+  height: 39%;
+  border-radius: 999px;
+  z-index: 5;
+  animation: pmKvcLayerIn 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.38s both;
+}
+
+/* 5. Skin & Personal Care — Top-Right Sculpted Cutout */
+.pm-kvc-5 {
+  top: 0;
+  right: 6%;
+  width: 26%;
+  height: 32%;
+  border-radius: 28px 96px 28px 96px;
+  z-index: 4;
+  animation: pmKvcLayerIn 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.44s both;
+}
+
+/* 6. Diabetes Care — Bottom-Left Organic Mask */
+.pm-kvc-6 {
+  bottom: 18px;
+  left: 7%;
+  width: 29%;
+  height: 37%;
+  border-radius: 32px 110px 32px 96px;
+  z-index: 4;
+  animation: pmKvcLayerIn 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.5s both;
+}
+
+/* Organic Cutout Bottom Boundary */
+.pm-kvc-bottom-cutout {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 76px;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.pm-kvc-bottom-cutout svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.pm-kvc-cut-fill {
+  fill: var(--pm-white);
+}
+
+.pm-kvc-cut-line {
+  fill: none;
+  stroke: rgba(19, 78, 46, 0.2);
+  stroke-width: 1.4;
+}
+
+@keyframes pmKvcCanvasReveal {
+  from {
+    opacity: 0;
+    clip-path: inset(8% 4% 8% 4% round 32px);
+  }
+  to {
+    opacity: 1;
+    clip-path: inset(0 0 0 0 round 0);
+  }
+}
+
+@keyframes pmKvcLayerIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes pmKvcStrokeDraw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes pmKvcBgDrift {
+  from {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  to {
+    transform: translate3d(-14px, 10px, 0) scale(1.03);
+  }
+}
+
+@media (max-width: 1199.98px) {
+  .pm-kvc-canvas {
+    height: 450px;
+  }
+}
+
+@media (max-width: 991.98px) {
+  .pm-cat-hero {
+    padding: 46px 0 84px;
+  }
+  .pm-kvc-bg-silhouette {
+    width: 90%;
+    height: 62%;
+    top: auto;
+    bottom: 24px;
+  }
+  .pm-kvc-canvas {
+    height: 440px;
+    margin: 12px auto 0;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .pm-kvc-canvas {
+    height: auto;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    padding-bottom: 8px;
+  }
+  .pm-kvc-tile {
+    position: static;
+    width: 100% !important;
+    height: auto !important;
+    aspect-ratio: 4 / 3.2;
+  }
+  .pm-kvc-1 { border-radius: 64px 20px 20px 20px; }
+  .pm-kvc-2 { border-radius: 20px 64px 20px 20px; }
+  .pm-kvc-3 { border-radius: 20px 20px 64px 20px; }
+  .pm-kvc-4 { border-radius: 64px; }
+  .pm-kvc-5 { border-radius: 20px 64px 20px 64px; }
+  .pm-kvc-6 { border-radius: 20px 20px 20px 64px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pm-kvc-bg-silhouette,
+  .pm-kvc-canvas,
+  .pm-kvc-line,
+  .pm-kvc-tile {
+    animation: none !important;
+    stroke-dashoffset: 0 !important;
+    transition: none !important;
+  }
+}
+
+/* 2. Section 02: Asymmetric Category Navigation Bento */
+.pm-cat-nav-section {
+  background-color: var(--pm-white);
+  padding: 96px 0;
+}
+
+.pm-cat-bento-card {
+  position: relative;
+  display: block;
+  border-radius: 22px;
+  overflow: hidden;
+  border: 1px solid var(--pm-border);
+  background-color: var(--pm-neutral);
+  cursor: pointer;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s ease, border-color 0.25s ease;
+}
+
+.pm-cat-bento-card:hover,
+.pm-cat-bento-card.active {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 38px rgba(19, 78, 46, 0.12);
+  border-color: var(--pm-green-deep);
+}
+
+.pm-cat-bento-lg {
+  height: 100%;
+  min-height: 410px;
+}
+
+.pm-cat-bento-sm {
+  height: 196px;
+}
+
+.pm-cat-bento-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.pm-cat-bento-card:hover img {
+  transform: scale(1.06);
+}
+
+.pm-cat-bento-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(19, 78, 46, 0.08) 28%, rgba(19, 78, 46, 0.88) 100%);
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  color: #FFFFFF;
+}
+
+/* 3. Section 03: Interactive Category Explorer */
+.pm-explorer-section {
+  background-color: var(--pm-surface-cream);
+  padding: 100px 0;
+  border-top-left-radius: 68px;
+  position: relative;
+}
+
+.pm-explorer-rail {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.pm-explorer-tab {
+  width: 100%;
+  text-align: left;
+  background-color: var(--pm-white);
+  border: 1px solid var(--pm-border);
+  border-radius: 14px;
+  padding: 14px 18px;
+  color: var(--pm-charcoal);
+  font-weight: 600;
+  font-size: 0.92rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.pm-explorer-tab:hover {
+  border-color: var(--pm-green-deep);
+  transform: translateX(4px);
+}
+
+.pm-explorer-tab.active {
+  background-color: var(--pm-green-deep);
+  border-color: var(--pm-green-deep);
+  color: #FFFFFF;
+}
+
+.pm-explorer-panel {
+  background-color: var(--pm-white);
+  border: 1px solid var(--pm-border);
+  border-radius: 26px;
+  padding: 32px;
+  box-shadow: 0 18px 42px rgba(19, 78, 46, 0.06);
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.pm-explorer-panel.switching {
+  opacity: 0.45;
+  transform: translateY(6px);
+}
+
+.pm-explorer-banner {
+  border-radius: 18px;
+  overflow: hidden;
+  aspect-ratio: 16 / 7;
+  background-color: var(--pm-neutral);
+}
+
+.pm-explorer-banner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.pm-subcat-pill {
+  border: 1px solid var(--pm-border);
+  background-color: var(--pm-warm-white);
+  color: var(--pm-charcoal);
+  border-radius: 999px;
+  padding: 5px 14px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.pm-subcat-pill.active,
+.pm-subcat-pill:hover {
+  background-color: var(--pm-green-deep);
+  border-color: var(--pm-green-deep);
+  color: #FFFFFF;
+}
+
+/* Catalog Packaging Frame & Controls */
+.pm-cat-prod-card .pm-prod-img {
+  background-color: #FFFFFF;
+  padding: 14px;
+}
+
+.pm-cat-prod-card .pm-prod-img img {
+  object-fit: contain;
+}
+
+.pm-prod-meta-line {
+  font-size: 0.76rem;
+  color: var(--pm-muted);
+  margin-bottom: 6px;
+}
+
+.pm-explorer-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+[data-theme="dark"] .pm-cat-prod-card .pm-prod-img {
+  background-color: #1F2A24;
+}
+
+/* 4. Section 04: Category-Specific Collections */
+.pm-collections-section {
+  background-color: var(--pm-warm-white);
+  padding: 96px 0;
+}
+
+.pm-collection-band {
+  background-color: var(--pm-white);
+  border: 1px solid var(--pm-border);
+  border-radius: 26px;
+  padding: 32px;
+  margin-bottom: 32px;
+}
+
+.pm-collection-band-mint {
+  background-color: var(--pm-surface-mint);
+}
+
+/* 5. Section 05: Browse by Healthcare Needs */
+.pm-needs-section {
+  background-color: var(--pm-white);
+  padding: 96px 0;
+  border-top-right-radius: 68px;
+}
+
+.pm-need-chip {
+  background-color: var(--pm-warm-white);
+  border: 1px solid var(--pm-border);
+  border-radius: 999px;
+  padding: 10px 20px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--pm-charcoal);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.2s ease;
+}
+
+.pm-need-chip.active,
+.pm-need-chip:hover {
+  background-color: var(--pm-green-deep);
+  border-color: var(--pm-green-deep);
+  color: #FFFFFF;
+  transform: translateY(-2px);
+}
+
+/* 6. Section 06: Featured Healthcare Essentials */
+.pm-cat-featured-section {
+  background-color: var(--pm-surface-mint);
+  padding: 96px 0;
+}
+
+/* 7. Section 07: Helpful Shopping Information Timeline */
+.pm-shopping-info-section {
+  background-color: var(--pm-warm-white);
+  padding: 96px 0;
+}
+
+/* 8. Section 08: Prescription Awareness Banner */
+.pm-rx-banner-section {
+  background: linear-gradient(135deg, #134E2E 0%, #1E633D 100%);
+  color: #FFFFFF;
+  padding: 84px 0;
+}
+
+/* 9. Section 09: Categories FAQ */
+.pm-cat-faq-section {
+  background-color: var(--pm-white);
+  padding: 96px 0;
+}
+
+/* Responsive */
+@media (max-width: 991.98px) {
+  .pm-cat-hero-shape {
+    width: 100%;
+    height: 44%;
+    top: auto;
+    bottom: 0;
+    border-bottom-left-radius: 0;
+    border-top-left-radius: 48px;
+  }
+
+  .pm-cat-hero-badge-card {
+    left: 12px;
+  }
+
+  .pm-explorer-rail {
+    flex-direction: row;
+    overflow-x: auto;
+    padding-bottom: 8px;
+    scrollbar-width: none;
+  }
+
+  .pm-explorer-rail::-webkit-scrollbar {
+    display: none;
+  }
+
+  .pm-explorer-tab {
+    width: auto;
+    white-space: nowrap;
+  }
+
+  .pm-explorer-section,
+  .pm-needs-section {
+    border-radius: 32px 0 0 0;
+  }
+
+  .pm-cat-nav-section,
+  .pm-explorer-section,
+  .pm-collections-section,
+  .pm-needs-section,
+  .pm-cat-featured-section,
+  .pm-shopping-info-section,
+  .pm-cat-faq-section {
+    padding: 64px 0;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .pm-cat-bento-lg {
+    min-height: 260px;
+  }
+
+  .pm-cat-bento-sm {
+    height: 165px;
+  }
+
+  .pm-explorer-panel,
+  .pm-collection-band {
+    padding: 20px;
+  }
+}

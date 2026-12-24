@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore Pharmacy Meridian categories — Pain & Fever Relief, Heart & Blood Pressure, Vitamins & Wellness, Baby & Maternal Care, Skin & Personal Care, and Diabetes Care.">
+  <title>Categories — Pharmacy Meridian</title>
+
+  <!-- Google Fonts: Plus Jakarta Sans + Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 & Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- Shared Design System + Categories Styles -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/editorial.css">
+  <link rel="stylesheet" href="css/catalog.css">
+  <link rel="stylesheet" href="css/categories.css">
+</head>
+<body>
+
+  <!-- Reusable Announcement Bar + Sticky 6-Page Navbar -->
+  <div id="navbar-container"></div>
+
+  <main>
+    <!-- ══ SECTION 01: CATEGORY HERO — KINETIC VISUAL CANVAS ═════════════ -->
+    <section class="pm-cat-hero" id="catKineticHero">
+      <div class="pm-kvc-bg-silhouette" aria-hidden="true"></div>
+
+      <div class="container position-relative" style="z-index: 2;">
+        <div class="row g-4 g-lg-5 align-items-center">
+          <!-- Left Side: Minimal Editorial Content (~40%) -->
+          <div class="col-12 col-lg-5 pm-reveal-up">
+            <div class="pm-kvc-editorial">
+              <span class="pm-section-eyebrow">Explore Categories</span>
+              <h1 class="pm-cat-hero-title">
+                Everything for Your<br class="d-none d-sm-inline"> Everyday Health.
+              </h1>
+              <p class="pm-section-sub mb-4" style="max-width: 390px;">
+                Discover healthcare essentials across six thoughtfully organized categories.
+              </p>
+              <a href="#category-navigator" class="btn pm-btn-green px-4 py-2">
+                Explore Categories <i class="bi bi-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Side: Sculptural 6-Layer Photographic Canvas (~60%) -->
+          <div class="col-12 col-lg-7">
+            <div class="pm-kvc-canvas" id="catKineticCanvas">
+              <!-- Subtle Outer Silhouette SVG Line -->
+              <svg class="pm-kvc-svg d-none d-md-block" viewBox="0 0 680 520" fill="none" aria-hidden="true">
+                <path class="pm-kvc-line" d="M64,160 C82,42 260,18 398,42 C538,66 638,162 634,302 C630,424 510,492 362,488 C212,484 74,404 54,282" />
+                <circle class="pm-kvc-marker" cx="398" cy="42" r="4.5" />
+                <circle class="pm-kvc-marker" cx="634" cy="302" r="4" />
+                <circle class="pm-kvc-marker" cx="152" cy="442" r="4.5" />
+              </svg>
+
+              <!-- 1. Pain & Fever Relief (Central Arched Window) -->
+              <a href="#collection-pain-fever" class="pm-kvc-tile pm-kvc-1" data-bento-cat="pain-fever" aria-label="Pain &amp; Fever Relief" title="Pain &amp; Fever Relief">
+                <img src="https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=800&q=80" alt="Pain &amp; Fever Relief">
+              </a>
+
+              <!-- 2. Heart & Blood Pressure (Top-Left Curved Layer) -->
+              <a href="#collection-heart-bp" class="pm-kvc-tile pm-kvc-2" data-bento-cat="heart-bp" data-kvc-parallax="10" aria-label="Heart &amp; Blood Pressure" title="Heart &amp; Blood Pressure">
+                <img src="https://images.unsplash.com/photo-1603398938378-e54eab446dde?auto=format&fit=crop&w=800&q=80" alt="Heart &amp; Blood Pressure">
+              </a>
+
+              <!-- 3. Vitamins & Wellness (Right Curved Ribbon) -->
+              <a href="#collection-vitamins-wellness" class="pm-kvc-tile pm-kvc-3" data-bento-cat="vitamins-wellness" aria-label="Vitamins &amp; Wellness" title="Vitamins &amp; Wellness">
+                <img src="https://images.unsplash.com/photo-1471864190281-a93a3070b6de?auto=format&fit=crop&w=800&q=80" alt="Vitamins &amp; Wellness">
+              </a>
+
+              <!-- 4. Baby & Maternal Care (Foreground Extending Oval) -->
+              <a href="#collection-baby-maternal" class="pm-kvc-tile pm-kvc-4" data-bento-cat="baby-maternal" data-kvc-parallax="16" aria-label="Baby &amp; Maternal Care" title="Baby &amp; Maternal Care">
+                <img src="https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?auto=format&fit=crop&w=800&q=80" alt="Baby &amp; Maternal Care">
+              </a>
+
+              <!-- 5. Skin & Personal Care (Top-Right Sculpted Cutout) -->
+              <a href="#collection-skin-personal" class="pm-kvc-tile pm-kvc-5" data-bento-cat="skin-personal" aria-label="Skin &amp; Personal Care" title="Skin &amp; Personal Care">
+                <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=800&q=80" alt="Skin &amp; Personal Care">
+              </a>
+
+              <!-- 6. Diabetes Care (Bottom-Left Organic Mask) -->
+              <a href="#collection-diabetes-care" class="pm-kvc-tile pm-kvc-6" data-bento-cat="diabetes-care" aria-label="Diabetes Care" title="Diabetes Care">
+                <img src="assets/images/products/glucose-monitor.jpg" alt="Diabetes Care">
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Organic Cutout Bottom Boundary -->
+      <div class="pm-kvc-bottom-cutout" aria-hidden="true">
+        <svg viewBox="0 0 1440 76" preserveAspectRatio="none">
+          <path class="pm-kvc-cut-fill" d="M0,62 C410,62 670,12 1030,28 C1220,36 1350,58 1440,52 L1440,76 L0,76 Z"></path>
+          <path class="pm-kvc-cut-line" d="M0,58 C410,58 670,8 1030,24 C1220,32 1350,54 1440,48"></path>
+        </svg>
+      </div>
+    </section>
+
+    <!-- ══ SECTION 02: INTERACTIVE CATEGORY NAVIGATION (BENTO) ═══════════ -->
+    <section id="category-navigator" class="pm-cat-nav-section">
+      <div class="container">
+        <div class="pm-band-head pm-reveal-up">
+          <span class="pm-section-eyebrow">Category Explorer</span>
+          <h2 class="pm-section-heading mb-1">Select a Category to Explore</h2>
+          <p class="pm-section-sub">Choose any category below to view its introduction, subcategories, and available products.</p>
+        </div>
+
+        <div class="row g-4 align-items-stretch">
+          <!-- Dominant Left Category -->
+          <div class="col-12 col-lg-5 pm-reveal-up">
+            <a href="#featured-explorer" class="pm-cat-bento-card pm-cat-bento-lg active" data-bento-cat="pain-fever">
+              <img src="https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=800&q=80" alt="Pain & Fever Relief">
+              <div class="pm-cat-bento-overlay">
+                <h3 class="h4 fw-bold text-white mb-1">Pain &amp; Fever Relief</h3>
+                <p class="small text-white text-opacity-75 mb-2">Tablets, capsules &amp; temperature monitoring</p>
+                <span class="small fw-semibold">Explore Category <i class="bi bi-arrow-right ms-1"></i></span>
+              </div>
+            </a>
+          </div>
+
+          <!-- Right 5 Categories -->
+          <div class="col-12 col-lg-7">
+            <div class="row g-4">
+              <div class="col-12 col-md-7 pm-reveal-up pm-stagger-1">
+                <a href="#featured-explorer" class="pm-cat-bento-card pm-cat-bento-sm" data-bento-cat="heart-bp">
+                  <img src="https://images.unsplash.com/photo-1603398938378-e54eab446dde?auto=format&fit=crop&w=700&q=80" alt="Heart & Blood Pressure" loading="lazy">
+                  <div class="pm-cat-bento-overlay">
+                    <h3 class="h6 fw-bold text-white mb-0">Heart &amp; Blood Pressure</h3>
+                    <span class="small text-white text-opacity-75">Monitors &amp; oximeters <i class="bi bi-arrow-right ms-1"></i></span>
+                  </div>
+                </a>
+              </div>
+              <div class="col-12 col-md-5 pm-reveal-up pm-stagger-2">
+                <a href="#featured-explorer" class="pm-cat-bento-card pm-cat-bento-sm" data-bento-cat="vitamins-wellness">
+                  <img src="https://images.unsplash.com/photo-1471864190281-a93a3070b6de?auto=format&fit=crop&w=500&q=80" alt="Vitamins & Wellness" loading="lazy">
+                  <div class="pm-cat-bento-overlay">
+                    <h3 class="h6 fw-bold text-white mb-0">Vitamins &amp; Wellness</h3>
+                    <span class="small text-white text-opacity-75">Daily hydration <i class="bi bi-arrow-right ms-1"></i></span>
+                  </div>
+                </a>
+              </div>
+              <div class="col-12 col-sm-6 col-md-4 pm-reveal-up pm-stagger-2">
+                <a href="#featured-explorer" class="pm-cat-bento-card pm-cat-bento-sm" data-bento-cat="baby-maternal">
+                  <img src="https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?auto=format&fit=crop&w=500&q=80" alt="Baby & Maternal Care" loading="lazy">
+                  <div class="pm-cat-bento-overlay">
+                    <h3 class="h6 fw-bold text-white mb-0">Baby &amp; Maternal Care</h3>
+                    <span class="small text-white text-opacity-75">Gentle care <i class="bi bi-arrow-right ms-1"></i></span>
+                  </div>
+                </a>
+              </div>
+              <div class="col-12 col-sm-6 col-md-4 pm-reveal-up pm-stagger-3">
+                <a href="#featured-explorer" class="pm-cat-bento-card pm-cat-bento-sm" data-bento-cat="skin-personal">
+                  <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=500&q=80" alt="Skin & Personal Care" loading="lazy">
+                  <div class="pm-cat-bento-overlay">
+                    <h3 class="h6 fw-bold text-white mb-0">Skin &amp; Personal Care</h3>
+                    <span class="small text-white text-opacity-75">Hygiene essentials <i class="bi bi-arrow-right ms-1"></i></span>
+                  </div>
+                </a>
+              </div>
+              <div class="col-12 col-md-4 pm-reveal-up pm-stagger-4">
+                <a href="#featured-explorer" class="pm-cat-bento-card pm-cat-bento-sm" data-bento-cat="diabetes-care">
+                  <img src="https://images.unsplash.com/photo-1584017911766-d451b3d0e843?auto=format&fit=crop&w=500&q=80" alt="Diabetes Care" loading="lazy">
+                  <div class="pm-cat-bento-overlay">
+                    <h3 class="h6 fw-bold text-white mb-0">Diabetes Care</h3>
+                    <span class="small text-white text-opacity-75">Monitoring care <i class="bi bi-arrow-right ms-1"></i></span>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ SECTION 03: FEATURED CATEGORY EXPLORER ════════════════════════ -->
+    <section id="featured-explorer" class="pm-explorer-section">
+      <div class="container">
+        <div class="pm-band-head pm-reveal-up">
+          <div class="pm-accent-rule" aria-hidden="true"></div>
+          <span class="pm-section-eyebrow">Interactive Explorer</span>
+          <h2 class="pm-section-heading mb-1">Find the Essentials That Matter to You.</h2>
+          <p class="pm-section-sub">Switch categories smoothly to inspect available products and requirements.</p>
+        </div>
+
+        <div class="row g-4 align-items-start">
+          <div class="col-12 col-lg-3">
+            <div class="pm-explorer-rail" id="categoryExplorerRail" role="tablist" aria-label="Category selector"></div>
+          </div>
+          <div class="col-12 col-lg-9">
+            <div class="pm-explorer-panel" id="categoryExplorerPanel" role="tabpanel"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ SECTION 04: CATEGORY-SPECIFIC PRODUCT COLLECTIONS ═════════════ -->
+    <section class="pm-collections-section">
+      <div class="container">
+        <div class="pm-band-head pm-reveal-up">
+          <span class="pm-section-eyebrow">Complete Directory</span>
+          <h2 class="pm-section-heading mb-1">Category Product Collections</h2>
+          <p class="pm-section-sub">Every category organized with clear OTC and RX Required labeling.</p>
+        </div>
+
+        <div id="categoryCollectionsContainer"></div>
+      </div>
+    </section>
+
+    <!-- ══ SECTION 05: BROWSE BY HEALTHCARE NEEDS ════════════════════════ -->
+    <section class="pm-needs-section">
+      <div class="container">
+        <div class="pm-band-head pm-reveal-up">
+          <span class="pm-section-eyebrow">Quick Shortcuts</span>
+          <h2 class="pm-section-heading mb-1">Explore More Ways to Find What You Need.</h2>
+          <p class="pm-section-sub mb-4">Filter the available catalog by everyday shopping need.</p>
+
+          <div class="d-flex flex-wrap gap-2">
+            <button type="button" class="pm-need-chip active" data-need-filter="all"><i class="bi bi-grid"></i> Everyday Healthcare Essentials</button>
+            <button type="button" class="pm-need-chip" data-need-filter="devices"><i class="bi bi-activity"></i> Health Monitoring Devices</button>
+            <button type="button" class="pm-need-chip" data-need-filter="baby"><i class="bi bi-stars"></i> Baby Care Essentials</button>
+            <button type="button" class="pm-need-chip" data-need-filter="hygiene"><i class="bi bi-droplet"></i> Personal Hygiene</button>
+            <button type="button" class="pm-need-chip" data-need-filter="rx"><i class="bi bi-file-earmark-medical"></i> Prescription Medicines</button>
+          </div>
+        </div>
+
+        <div class="row row-cols-2 row-cols-md-3 row-cols-lg-4 g-3 g-md-4" id="needsFilteredGrid"></div>
+      </div>
+    </section>
+
+    <!-- ══ SECTION 06: FEATURED HEALTHCARE ESSENTIALS ════════════════════ -->
+    <section class="pm-cat-featured-section">
+      <div class="container">
+        <div class="pm-band-head pm-reveal-up">
+          <div class="pm-accent-rule" aria-hidden="true"></div>
+          <span class="pm-section-eyebrow">Selected Essentials</span>
+          <h2 class="pm-section-heading mb-0">Selected Essentials for Everyday Care.</h2>
+        </div>
+
+        <div class="row g-4 align-items-stretch">
+          <div class="col-12 col-lg-5 pm-reveal-up">
+            <div class="pm-mag-feature-card">
+              <div>
+                <span class="pm-promo-badge">Cardio · RX Required</span>
+                <h3 class="h4 fw-bold mb-1">BP Monitor Digital</h3>
+                <div class="fs-5 fw-bold mb-2" style="color: var(--pm-green-deep);">₹1,890 <span class="small fw-normal text-muted">one unit</span></div>
+                <p class="text-muted small mb-3">Upper arm, Bluetooth</p>
+                <button type="button" class="btn pm-btn-green pm-btn-sm" data-add-cart="blood-pressure-monitor">
+                  Add to Cart <i class="bi bi-bag-plus"></i>
+                </button>
+              </div>
+              <img src="https://images.unsplash.com/photo-1603398938378-e54eab446dde?auto=format&fit=crop&w=700&q=80" alt="BP Monitor Digital" class="pm-mag-img-bleed" loading="lazy">
+            </div>
+          </div>
+
+          <div class="col-12 col-lg-7">
+            <div class="row g-4 h-100">
+              <div class="col-12 col-md-6 pm-reveal-up pm-stagger-1">
+                <div class="pm-mag-side-card h-100">
+                  <div>
+                    <span class="pm-promo-badge">Pain care · OTC</span>
+                    <h3 class="h6 fw-bold mb-1">Paracetamol 500mg</h3>
+                    <div class="fw-bold mb-2" style="color: var(--pm-green-deep);">₹45 <span class="small fw-normal text-muted">per strip</span></div>
+                    <button type="button" class="btn pm-btn-green pm-btn-sm" data-add-cart="paracetamol-500">Add</button>
+                  </div>
+                  <img src="https://images.unsplash.com/photo-1550572017-edd951b55104?auto=format&fit=crop&w=350&q=80" alt="Paracetamol 500mg" class="pm-offer-img" loading="lazy">
+                </div>
+              </div>
+              <div class="col-12 col-md-6 pm-reveal-up pm-stagger-2">
+                <div class="pm-mag-side-card h-100">
+                  <div>
+                    <span class="pm-promo-badge">Devices · OTC</span>
+                    <h3 class="h6 fw-bold mb-1">Pulse Oximeter</h3>
+                    <div class="fw-bold mb-2" style="color: var(--pm-green-deep);">₹349 <span class="small fw-normal text-muted">one unit</span></div>
+                    <button type="button" class="btn pm-btn-green pm-btn-sm" data-add-cart="pulse-oximeter">Add</button>
+                  </div>
+                  <img src="https://images.unsplash.com/photo-1584017911766-d451b3d0e843?auto=format&fit=crop&w=350&q=80" alt="Pulse Oximeter" class="pm-offer-img" loading="lazy">
+                </div>
+              </div>
+              <div class="col-12 pm-reveal-up pm-stagger-3">
+                <div class="pm-mag-side-card">
+                  <div>
+                    <span class="pm-promo-badge">Devices · OTC</span>
+                    <h3 class="h5 fw-bold mb-1">Digital Thermometer</h3>
+                    <p class="text-muted small mb-2">Fast clinical temperature reading · Configurable per unit</p>
+                    <button type="button" class="btn pm-btn-green pm-btn-sm" data-add-cart="digital-thermometer">Add to Cart</button>
+                  </div>
+                  <img src="https://upload.wikimedia.org/wikipedia/commons/d/d0/Digital_Thermometer.jpg" alt="Digital Thermometer" class="pm-mag-side-thumb" loading="lazy">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ SECTION 07: HELPFUL SHOPPING INFORMATION ══════════════════════ -->
+    <section class="pm-shopping-info-section">
+      <div class="container">
+        <div class="text-center pm-band-head pm-reveal-up">
+          <span class="pm-section-eyebrow">Shopping Guide</span>
+          <h2 class="pm-section-heading mb-1">How Category Shopping Works</h2>
+          <p class="pm-section-sub mx-auto" style="max-width: 520px;">Four clear steps from finding a product to completing your order.</p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-12 col-md-6 col-lg-3 pm-reveal-up">
+            <div class="pm-bento-tile">
+              <div class="pm-approach-num mb-3">01</div>
+              <h3 class="h6 fw-bold mb-2">Explore Categories</h3>
+              <p class="text-muted small mb-0">Start by browsing the category that matches the type of healthcare product you are looking for.</p>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3 pm-reveal-up pm-stagger-1">
+            <div class="pm-bento-tile">
+              <div class="pm-approach-num mb-3">02</div>
+              <h3 class="h6 fw-bold mb-2">Review Product Details</h3>
+              <p class="text-muted small mb-0">Check the available product information, price and ordering requirements before proceeding.</p>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3 pm-reveal-up pm-stagger-2">
+            <div class="pm-bento-tile">
+              <div class="pm-approach-num mb-3">03</div>
+              <h3 class="h6 fw-bold mb-2">Follow Prescription Requirements</h3>
+              <p class="text-muted small mb-0">Where a prescription is required, follow the provided submission and verification process.</p>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3 pm-reveal-up pm-stagger-3">
+            <div class="pm-bento-tile">
+              <div class="pm-approach-num mb-3">04</div>
+              <h3 class="h6 fw-bold mb-2">Continue Your Order</h3>
+              <p class="text-muted small mb-0">Add eligible products to your cart and continue through the available ordering process.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ SECTION 08: PRESCRIPTION AWARENESS BANNER ═════════════════════ -->
+    <section class="pm-rx-banner-section">
+      <div class="container">
+        <div class="row g-5 align-items-center">
+          <div class="col-12 col-lg-7 pm-reveal-up">
+            <span class="pm-hero-kicker mb-2">Prescription Guidance</span>
+            <h2 class="pm-section-heading text-white mb-3">Some Medicines Need an Extra Step of Care.</h2>
+            <p class="text-white text-opacity-85 mb-4" style="max-width: 540px;">
+              Certain medicines require a valid prescription before they can be supplied. Check the product requirements and follow the prescription submission and pharmacist verification process where applicable.
+            </p>
+            <button type="button" class="btn pm-btn-mint px-4 py-2 open-rx-modal-btn">
+              <i class="bi bi-upload me-1"></i> Upload Prescription
+            </button>
+          </div>
+          <div class="col-12 col-lg-5 pm-reveal-up pm-stagger-1">
+            <div class="pm-stage-photo">
+              <img src="assets/images/pharmacist-review.jpg" alt="Pharmacist reviewing prescription requirements" loading="lazy">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ SECTION 09: CATEGORIES FAQ (SPLIT LAYOUT) ═════════════════════ -->
+    <section id="faq" class="pm-cat-faq-section">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-12 col-lg-5 pm-reveal-up">
+            <div class="pm-accent-rule" aria-hidden="true"></div>
+            <span class="pm-section-eyebrow">Category FAQ</span>
+            <h2 class="pm-section-heading mb-3">Questions About Categories &amp; Ordering</h2>
+            <p class="pm-section-sub">
+              Helpful answers on browsing categories, checking prescription labels, and adding items to your cart.
+            </p>
+          </div>
+
+          <div class="col-12 col-lg-7 pm-reveal-up pm-stagger-1">
+            <div class="accordion pm-accordion" id="catFaqAccordion">
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#catFaq1" aria-expanded="true" aria-controls="catFaq1">
+                    1. How do I find a particular healthcare product?
+                  </button>
+                </h3>
+                <div id="catFaq1" class="accordion-collapse collapse show" data-bs-parent="#catFaqAccordion">
+                  <div class="accordion-body">
+                    Use the Interactive Category Explorer or the Healthcare Needs filter chips on this page to narrow down items by category or product type.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#catFaq2" aria-expanded="false" aria-controls="catFaq2">
+                    2. How are products organized into categories?
+                  </button>
+                </h3>
+                <div id="catFaq2" class="accordion-collapse collapse" data-bs-parent="#catFaqAccordion">
+                  <div class="accordion-body">
+                    Products are grouped into six main categories: Pain &amp; Fever Relief, Heart &amp; Blood Pressure, Vitamins &amp; Wellness, Baby &amp; Maternal Care, Skin &amp; Personal Care, and Diabetes Care.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#catFaq3" aria-expanded="false" aria-controls="catFaq3">
+                    3. Can I browse different categories before adding products to my cart?
+                  </button>
+                </h3>
+                <div id="catFaq3" class="accordion-collapse collapse" data-bs-parent="#catFaqAccordion">
+                  <div class="accordion-body">
+                    Yes. You can switch between categories freely and add items from any category into your persistent shopping cart.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#catFaq4" aria-expanded="false" aria-controls="catFaq4">
+                    4. How do I identify medicines that require a prescription?
+                  </button>
+                </h3>
+                <div id="catFaq4" class="accordion-collapse collapse" data-bs-parent="#catFaqAccordion">
+                  <div class="accordion-body">
+                    Every product card displays either an <strong>OTC</strong> label or an <strong>RX REQUIRED</strong> badge in the top-left corner of the product image.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#catFaq5" aria-expanded="false" aria-controls="catFaq5">
+                    5. Can I order multiple products from different categories?
+                  </button>
+                </h3>
+                <div id="catFaq5" class="accordion-collapse collapse" data-bs-parent="#catFaqAccordion">
+                  <div class="accordion-body">
+                    Yes. You can combine items across categories in one cart. If any item in your cart requires a prescription, the cart drawer reminds you to upload your prescription.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#catFaq6" aria-expanded="false" aria-controls="catFaq6">
+                    6. What should I do if the product I am looking for is unavailable?
+                  </button>
+                </h3>
+                <div id="catFaq6" class="accordion-collapse collapse" data-bs-parent="#catFaqAccordion">
+                  <div class="accordion-body">
+                    You can submit a prescription enquiry via the <strong>Upload Prescription</strong> modal or reach out through the Contact page for availability updates.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Reusable Footer Component -->
+  <div id="footer-container"></div>
+
+  <!-- Cart Offcanvas Drawer -->
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="cartOffcanvas" aria-labelledby="cartOffcanvasLabel">
+    <div class="offcanvas-header border-bottom">
+      <h5 class="offcanvas-title fw-bold d-flex align-items-center gap-2" id="cartOffcanvasLabel">
+        <i class="bi bi-bag" style="color: var(--pm-green-deep);"></i> Your Cart
+      </h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column">
+      <div id="cartItemsList" class="flex-grow-1 overflow-auto"></div>
+      <div class="border-top pt-3 mt-3">
+        <div class="d-flex justify-content-between small mb-2">
+          <span class="text-muted">PRESCRIPTION CHECK:</span>
+          <span id="cartPrescriptionWarning">NOT REQUIRED</span>
+        </div>
+        <div class="d-flex justify-content-between align-items-center mb-3">
+          <span class="fw-semibold">Estimated Total</span>
+          <span class="fs-5 fw-bold" id="cartEstimatedTotal">₹0</span>
+        </div>
+        <button type="button" id="cartCheckoutBtn" class="btn pm-btn-green w-100">
+          Secure Checkout <i class="bi bi-arrow-right"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Prescription Upload Modal (for Section 08 CTA) -->
+  <div class="modal fade" id="rxUploadModal" tabindex="-1" aria-labelledby="rxUploadModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content rounded-4 border-0 shadow-lg">
+        <div class="modal-header border-bottom">
+          <div>
+            <h5 class="modal-title fw-bold" id="rxUploadModalLabel">Upload Prescription for Home Delivery</h5>
+            <p class="text-muted small mb-0">Licensed pharmacist verification &amp; direct doorstep dispatch.</p>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4">
+          <div id="rxModalFormView">
+            <form id="globalRxForm" class="row g-3">
+              <div class="col-12 col-md-6">
+                <label class="form-label small fw-semibold" for="rxModalName">Full Name *</label>
+                <input type="text" id="rxModalName" class="form-control" placeholder="e.g. Anjali R." required>
+              </div>
+              <div class="col-12 col-md-6">
+                <label class="form-label small fw-semibold" for="rxModalPhone">Phone Number *</label>
+                <input type="tel" id="rxModalPhone" class="form-control" placeholder="+91 98765 43210" required>
+              </div>
+              <div class="col-12">
+                <label class="form-label small fw-semibold" for="rxModalAddress">Delivery Street Address *</label>
+                <input type="text" id="rxModalAddress" class="form-control" placeholder="House/Flat No., Street, Building Name" required>
+              </div>
+              <div class="col-12 col-md-6">
+                <label class="form-label small fw-semibold" for="rxModalCity">City / Neighborhood *</label>
+                <input type="text" id="rxModalCity" class="form-control" placeholder="e.g. Bengaluru" required>
+              </div>
+              <div class="col-12 col-md-6">
+                <label class="form-label small fw-semibold" for="rxModalPincode">Pincode / Zip Code *</label>
+                <input type="text" id="rxModalPincode" class="form-control" placeholder="e.g. 560001" required>
+              </div>
+              <div class="col-12">
+                <label class="form-label small fw-semibold">Attach Prescription Image or PDF *</label>
+                <div id="rxModalDropzone" class="pm-rx-dropzone">
+                  <i class="bi bi-cloud-arrow-up fs-2 d-block mb-1" style="color: var(--pm-green-deep);"></i>
+                  <span id="rxFileLabel" class="fw-semibold d-block" style="color: var(--pm-green-deep);">Click or Drag &amp; Drop Prescription</span>
+                  <span class="small text-muted">JPG, PNG or PDF (Max 10MB)</span>
+                  <input type="file" id="rxModalFile" class="d-none" accept="image/*,.pdf">
+                </div>
+              </div>
+              <div class="col-12">
+                <label class="form-label small fw-semibold" for="rxModalNotes">Medications or Pharmacist Notes</label>
+                <textarea id="rxModalNotes" class="form-control" rows="2" placeholder="Optional notes for the reviewing pharmacist..."></textarea>
+              </div>
+              <div class="col-12 mt-4">
+                <button type="submit" class="btn pm-btn-green w-100">
+                  Submit Order for Home Delivery <i class="bi bi-arrow-right"></i>
+                </button>
+              </div>
+            </form>
+          </div>
+          <div id="rxModalSuccessView" class="d-none text-center py-3">
+            <h4 class="fw-bold mb-2">Prescription Order Submitted!</h4>
+            <p class="text-muted small mx-auto mb-3" style="max-width: 440px;">
+              Our licensed pharmacist is reviewing your prescription. We will contact you at <strong id="rxSuccessPhone"></strong> to confirm medication pricing &amp; dispatch timing.
+            </p>
+            <div class="p-3 rounded-3 bg-light border text-start small mb-4">
+              <div><strong>Delivery Address:</strong> <span id="rxSuccessAddress"></span></div>
+              <div class="mt-1"><strong>Status:</strong> <span class="fw-semibold" style="color: var(--pm-green-deep);">Pharmacist Verification Active</span></div>
+            </div>
+            <button type="button" class="btn pm-btn-green px-4" data-bs-dismiss="modal">Done</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/categories-data.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/categories.js"></script>
+</body>
+</html>

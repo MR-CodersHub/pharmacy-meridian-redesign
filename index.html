@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Pharmacy Meridian — Licensed online pharmacy. Discover trusted medicines, everyday healthcare essentials, and pharmacist-reviewed prescription delivery.">
+  <title>Pharmacy Meridian — Your Health &amp; Wellness, All in One Place</title>
+
+  <!-- Google Fonts: Plus Jakarta Sans + Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Bootstrap 5 & Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/editorial.css">
+  <link rel="stylesheet" href="css/catalog.css">
+</head>
+
+<body>
+
+  <!-- Announcement Bar + Sticky 6-Page Navbar -->
+  <div id="navbar-container"></div>
+
+  <main>
+    <!-- ══ SECTION 04: MAIN HERO BANNER (WIDE & TALL WITH LARGE SIDE PRODUCTS) ══ -->
+    <section class="pm-hero-section">
+      <div class="container-fluid px-3 px-lg-4 px-xl-5">
+        <div class="pm-hero-banner">
+          <!-- Left Framing Product Cluster -->
+          <img src="assets/images/hero-left-products.jpg" alt="Medicine boxes, tablet blister pack, and vitamin bottle"
+            class="pm-hero-side-img pm-hero-side-left">
+
+          <!-- Centered Hero Content -->
+          <div class="pm-hero-center">
+            <div class="pm-hero-kicker-wrap">
+              <span class="pm-hero-kicker-line" aria-hidden="true"></span>
+              <span class="pm-hero-kicker mb-0">Licensed Online Pharmacy · Reg. No. MP-2291</span>
+              <span class="pm-hero-kicker-line" aria-hidden="true"></span>
+            </div>
+            <h1 class="pm-hero-heading">Your Health &amp; Wellness, All in One Place.</h1>
+            <p class="pm-hero-text">
+              Discover trusted medicines, healthcare essentials and convenient pharmacy services with Pharmacy Meridian.
+            </p>
+            <div class="d-flex flex-wrap justify-content-center gap-3">
+              <a href="#popular-products" class="btn pm-btn-mint px-4 py-2">
+                Shop Medicines <i class="bi bi-arrow-right"></i>
+              </a>
+              <a href="#categories" class="btn pm-btn-outline-light px-4 py-2">
+                Explore Categories
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Framing Product Cluster -->
+          <img src="assets/images/hero-right-products.jpg"
+            alt="Digital blood pressure monitor, pulse oximeter, and baby lotion"
+            class="pm-hero-side-img pm-hero-side-right">
+
+          <!-- Bottom Curved Cutout Shape -->
+          <svg class="pm-hero-curve" viewBox="0 0 1440 84" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M0,84 C44,84 62,14 114,14 L1326,14 C1378,14 1396,84 1440,84 L1440,84 L0,84 Z"></path>
+          </svg>
+        </div>
+
+        <!-- ══ HORIZONTAL FLOATING TRUST RAIL ══════════════════════════════ -->
+        <div class="pm-trust-rail-wrap">
+          <div class="pm-trust-rail">
+            <div class="pm-rail-item">
+              <span class="pm-rail-dot" aria-hidden="true"></span>
+              <div class="pm-rail-icon"><i class="bi bi-truck"></i></div>
+              <div>
+                <div class="fw-bold small">Express Delivery</div>
+                <div class="text-muted" style="font-size: 0.76rem;">Under 4 hours dispatch</div>
+              </div>
+            </div>
+            <div class="pm-rail-item">
+              <span class="pm-rail-dot" aria-hidden="true"></span>
+              <div class="pm-rail-icon"><i class="bi bi-shield-check"></i></div>
+              <div>
+                <div class="fw-bold small">Pharmacist Verification</div>
+                <div class="text-muted" style="font-size: 0.76rem;">100% human reviewed</div>
+              </div>
+            </div>
+            <div class="pm-rail-item">
+              <span class="pm-rail-dot" aria-hidden="true"></span>
+              <div class="pm-rail-icon"><i class="bi bi-patch-check"></i></div>
+              <div>
+                <div class="fw-bold small">Genuine Products</div>
+                <div class="text-muted" style="font-size: 0.76rem;">Direct from FDA partners</div>
+              </div>
+            </div>
+            <div class="pm-rail-item">
+              <span class="pm-rail-dot" aria-hidden="true"></span>
+              <div class="pm-rail-icon"><i class="bi bi-lock"></i></div>
+              <div>
+                <div class="fw-bold small">Secure Shopping</div>
+                <div class="text-muted" style="font-size: 0.76rem;">HIPAA compliant logs</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Meridian Flow Connector into 3D Product Showcase -->
+    <div class="pm-flow-bridge pm-reveal-up" aria-hidden="true">
+      <svg class="pm-flow-svg" viewBox="0 0 1180 56" preserveAspectRatio="none">
+        <path class="pm-flow-path" d="M590,0 C590,28 520,28 520,56"></path>
+        <circle class="pm-flow-node" cx="590" cy="4" r="4"></circle>
+        <circle class="pm-flow-node" cx="520" cy="52" r="4"></circle>
+      </svg>
+    </div>
+
+    <!-- ══ ANIMATED PRODUCT SHOWCASE (IMMEDIATELY AFTER HERO SECTION) ══════ -->
+    <section class="pm-showcase-section is-active" id="productShowcaseSection"
+      aria-label="Featured Pharmacy Meridian product showcase">
+      <div class="pm-showcase-ambient" aria-hidden="true"></div>
+      <div class="container">
+        <div class="pm-showcase-stage" id="productShowcaseStage">
+          <div class="pm-showcase-shadow" aria-hidden="true"></div>
+
+          <div class="pm-layer pm-layer-leaf" data-parallax="14">
+            <img src="assets/images/leaf.png" alt="Floating capsules and botanical leaves" class="pm-showcase-leaf">
+          </div>
+
+          <div class="pm-layer pm-layer-bottle" data-parallax="8">
+            <div class="pm-bottle-rig">
+              <img src="assets/images/bottle.png" alt="Pharmacy Meridian green glass medicine bottle"
+                class="pm-showcase-bottle">
+              <img src="assets/images/cap.png" alt="Green bottle cap opening from bottle"
+                class="pm-showcase-cap">
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Organic asymmetric curve into Popular Categories -->
+      <svg class="pm-divider-svg pm-fill-white" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0,22 C340,64 1020,-6 1440,38 L1440,60 L0,60 Z"></path>
+      </svg>
+    </section>
+
+    <!-- ══ ASYMMETRIC CATEGORY GALLERY ════════════════════════════════════ -->
+    <section id="categories" class="pm-cat-gallery">
+      <div class="container">
+        <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end gap-3 pm-band-head pm-reveal-up">
+          <div>
+            <span class="pm-section-eyebrow">Product Categories</span>
+            <h2 class="pm-section-heading mb-1">Explore Our Popular Categories</h2>
+            <p class="pm-section-sub">Find everyday healthcare essentials with easy category-based shopping.</p>
+          </div>
+          <a href="categories.html" class="fw-semibold small" style="color: var(--pm-green-deep);">
+            View All Categories <i class="bi bi-arrow-right ms-1"></i>
+          </a>
+        </div>
+
+        <div class="row g-4 align-items-stretch">
+          <!-- Dominant Left Full-Bleed Category Tile -->
+          <div class="col-12 col-lg-5 pm-reveal-up">
+            <a href="categories.html?category=pain-fever" class="pm-cat-tile-lg">
+              <img src="https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=800&q=80" alt="Pain & Fever Relief" loading="lazy">
+              <div class="pm-cat-overlay">
+                <span class="badge bg-white text-dark rounded-pill px-3 py-1 mb-2" style="width: fit-content; font-size: 0.72rem;">Most Ordered</span>
+                <h3 class="h3 fw-bold text-white mb-1">Pain &amp; Fever Relief</h3>
+                <p class="small text-white text-opacity-75 mb-3">Tablets, syrups, gels &amp; everyday relief</p>
+                <span class="btn pm-btn-mint pm-btn-sm" style="width: fit-content;">
+                  Explore Category <i class="bi bi-arrow-up-right"></i>
+                </span>
+              </div>
+            </a>
+          </div>
+
+          <!-- Asymmetric Right Mosaic (5 Supporting Tiles) -->
+          <div class="col-12 col-lg-7">
+            <div class="row g-4">
+              <div class="col-12 col-md-7 pm-reveal-up pm-stagger-1">
+                <a href="categories.html?category=heart-bp" class="pm-cat-tile-sm">
+                  <img src="https://images.unsplash.com/photo-1603398938378-e54eab446dde?auto=format&fit=crop&w=700&q=80" alt="Heart & Blood Pressure" loading="lazy">
+                  <div class="pm-cat-float-label">
+                    <span class="fw-bold small">Heart &amp; Blood Pressure</span>
+                    <i class="bi bi-arrow-up-right" style="color: var(--pm-green-deep);"></i>
+                  </div>
+                </a>
+              </div>
+              <div class="col-12 col-md-5 pm-reveal-up pm-stagger-2">
+                <a href="categories.html?category=vitamins-wellness" class="pm-cat-tile-sm">
+                  <img src="https://images.unsplash.com/photo-1471864190281-a93a3070b6de?auto=format&fit=crop&w=500&q=80" alt="Vitamins & Wellness" loading="lazy">
+                  <div class="pm-cat-float-label">
+                    <span class="fw-bold small">Vitamins &amp; Wellness</span>
+                    <i class="bi bi-arrow-up-right" style="color: var(--pm-green-deep);"></i>
+                  </div>
+                </a>
+              </div>
+              <div class="col-12 col-sm-6 col-md-4 pm-reveal-up pm-stagger-2">
+                <a href="categories.html?category=baby-maternal" class="pm-cat-tile-sm">
+                  <img src="https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?auto=format&fit=crop&w=500&q=80" alt="Baby & Maternal Care" loading="lazy">
+                  <div class="pm-cat-float-label">
+                    <span class="fw-bold small">Baby &amp; Maternal</span>
+                    <i class="bi bi-arrow-up-right" style="color: var(--pm-green-deep);"></i>
+                  </div>
+                </a>
+              </div>
+              <div class="col-12 col-sm-6 col-md-4 pm-reveal-up pm-stagger-3">
+                <a href="categories.html?category=skin-personal" class="pm-cat-tile-sm">
+                  <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=500&q=80" alt="Skin & Personal Care" loading="lazy">
+                  <div class="pm-cat-float-label">
+                    <span class="fw-bold small">Skin &amp; Personal</span>
+                    <i class="bi bi-arrow-up-right" style="color: var(--pm-green-deep);"></i>
+                  </div>
+                </a>
+              </div>
+              <div class="col-12 col-md-4 pm-reveal-up pm-stagger-4">
+                <a href="categories.html?category=diabetes-care" class="pm-cat-tile-sm">
+                  <img src="https://images.unsplash.com/photo-1584017911766-d451b3d0e843?auto=format&fit=crop&w=500&q=80" alt="Diabetes Care" loading="lazy">
+                  <div class="pm-cat-float-label">
+                    <span class="fw-bold small">Diabetes Care</span>
+                    <i class="bi bi-arrow-up-right" style="color: var(--pm-green-deep);"></i>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ MAGAZINE-STYLE FEATURED PROMOTIONAL PRODUCTS ═══════════════════ -->
+    <section id="featured-services" class="pm-mag-section">
+      <div class="pm-mag-backdrop" aria-hidden="true"></div>
+      <div class="container position-relative" style="z-index: 2;">
+        <div class="pm-band-head pm-reveal-up">
+          <div class="pm-accent-rule" aria-hidden="true"></div>
+          <span class="pm-section-eyebrow">Featured Essentials</span>
+          <h2 class="pm-section-heading">Discover Featured Healthcare Essentials</h2>
+          <p class="pm-section-sub">Explore selected medicines and healthcare products.</p>
+        </div>
+
+        <div class="row g-4 align-items-stretch">
+          <!-- Large Left Overlapping Feature Card -->
+          <div class="col-12 col-lg-6 pm-reveal-up">
+            <div class="pm-mag-feature-card">
+              <div>
+                <span class="pm-promo-badge">Cardio · RX Required</span>
+                <h3 class="h3 fw-bold mb-1">BP Monitor Digital</h3>
+                <div class="fs-4 fw-bold mb-2" style="color: var(--pm-green-deep);">₹1,890 <span class="fs-6 fw-normal text-muted">one unit</span></div>
+                <p class="text-muted small mb-3" style="max-width: 380px;">
+                  Upper arm digital blood pressure monitor with Bluetooth connectivity for reliable home tracking.
+                </p>
+                <a href="categories.html?category=heart-bp" class="btn pm-btn-green pm-btn-sm">
+                  View Product <i class="bi bi-arrow-right"></i>
+                </a>
+              </div>
+              <img src="https://images.unsplash.com/photo-1603398938378-e54eab446dde?auto=format&fit=crop&w=700&q=80" alt="BP Monitor Digital" class="pm-mag-img-bleed" loading="lazy">
+            </div>
+          </div>
+
+          <!-- Two Staggered Right Overlapping Panels -->
+          <div class="col-12 col-lg-6 d-flex flex-column justify-content-center gap-4">
+            <div class="pm-mag-side-card pm-reveal-up pm-stagger-1">
+              <div>
+                <span class="pm-promo-badge">Pain Care · OTC</span>
+                <h3 class="h4 fw-bold mb-1">Paracetamol 500mg</h3>
+                <div class="fs-5 fw-bold mb-2" style="color: var(--pm-green-deep);">₹45 <span class="small fw-normal text-muted">per strip</span></div>
+                <p class="text-muted small mb-3">15 tablets · Fast relief from fever and mild to moderate pain.</p>
+                <button type="button" class="btn pm-btn-green pm-btn-sm" data-add-cart="paracetamol-500">
+                  Shop Now <i class="bi bi-bag-plus"></i>
+                </button>
+              </div>
+              <img src="https://images.unsplash.com/photo-1550572017-edd951b55104?auto=format&fit=crop&w=400&q=80" alt="Paracetamol 500mg" class="pm-mag-side-thumb" loading="lazy">
+            </div>
+
+            <div class="pm-mag-side-card pm-reveal-up pm-stagger-2">
+              <div>
+                <span class="pm-promo-badge">Baby Care · OTC</span>
+                <h3 class="h4 fw-bold mb-1">Johnson's CottonTouch Baby Lotion</h3>
+                <div class="fs-5 fw-bold mb-2" style="color: var(--pm-green-deep);">₹310 <span class="small fw-normal text-muted">per jar</span></div>
+                <p class="text-muted small mb-3">200ml gentle baby lotion blended for sensitive skin.</p>
+                <button type="button" class="btn pm-btn-green pm-btn-sm" data-add-cart="baby-lotion-gentle">
+                  Shop Now <i class="bi bi-bag-plus"></i>
+                </button>
+              </div>
+              <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=400&q=80" alt="Johnson's CottonTouch Baby Lotion" class="pm-mag-side-thumb" loading="lazy">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ TRUSTED CATALOG (ENHANCED 8-PRODUCT SHOWCASE) ═════════════════ -->
+    <section id="popular-products" class="pm-catalog-showcase pm-reveal-up">
+      <!-- Top Custom Asymmetric SVG Boundary -->
+      <div class="pm-catalog-top-boundary" aria-hidden="true">
+        <svg viewBox="0 0 1440 82" preserveAspectRatio="none">
+          <path class="pm-cat-top-fill" d="M0,0 L1440,0 L1440,46 C1260,46 1180,14 1020,14 C860,14 820,58 640,58 C420,58 260,18 0,44 Z"></path>
+          <path class="pm-cat-top-line-a" d="M0,44 C260,18 420,58 640,58 C820,58 860,14 1020,14 C1180,14 1260,46 1440,46"></path>
+          <path class="pm-cat-top-line-b" d="M0,56 C290,28 450,68 650,68 C840,68 890,26 1040,26 C1190,26 1270,56 1440,56"></path>
+          <circle class="pm-cat-node pm-cat-node-1" cx="310" cy="39" r="5"></circle>
+          <circle class="pm-cat-node pm-cat-node-2" cx="640" cy="58" r="6"></circle>
+          <circle class="pm-cat-node pm-cat-node-3" cx="1020" cy="14" r="5"></circle>
+        </svg>
+      </div>
+
+      <!-- Background Ambient Lighting & Subtle Pharmaceutical Motifs -->
+      <div class="pm-catalog-ambient-1" aria-hidden="true"></div>
+      <div class="pm-catalog-ambient-2" aria-hidden="true"></div>
+      <div class="pm-catalog-pill-bg pm-catalog-pill-1" aria-hidden="true"></div>
+      <div class="pm-catalog-pill-bg pm-catalog-pill-2" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="d-flex flex-column flex-sm-row justify-content-between align-items-sm-end gap-2 pm-band-head pm-reveal-up">
+          <div>
+            <span class="pm-section-eyebrow">Trusted Catalog</span>
+            <h2 class="pm-section-heading mb-1">Popular Products</h2>
+            <p class="pm-section-sub">Essential medicines, home monitoring devices, and daily care products.</p>
+          </div>
+          <a href="categories.html" class="fw-semibold small" style="color: var(--pm-green-deep);">
+            View All Products <i class="bi bi-arrow-right ms-1"></i>
+          </a>
+        </div>
+
+        <div class="row row-cols-2 row-cols-md-3 row-cols-lg-4 g-3 g-md-4" id="popularProductsGrid">
+          <!-- Populated dynamically by js/main.js from js/products.js -->
+        </div>
+      </div>
+
+      <!-- Bottom Custom Asymmetric SVG Boundary -->
+      <div class="pm-catalog-bottom-boundary" aria-hidden="true">
+        <svg viewBox="0 0 1440 88" preserveAspectRatio="none">
+          <path class="pm-cat-bottom-fill" d="M0,48 C240,78 480,18 760,36 C1040,54 1260,12 1440,38 L1440,88 L0,88 Z"></path>
+          <path class="pm-cat-bottom-line" d="M0,48 C240,78 480,18 760,36 C1040,54 1260,12 1440,38"></path>
+          <path class="pm-cat-bottom-pulse" d="M0,48 C240,78 480,18 760,36 C1040,54 1260,12 1440,38"></path>
+          <circle class="pm-cat-node pm-cat-node-1" cx="420" cy="40" r="5"></circle>
+          <circle class="pm-cat-node pm-cat-node-2" cx="760" cy="36" r="6"></circle>
+          <circle class="pm-cat-node pm-cat-node-3" cx="1180" cy="24" r="5"></circle>
+        </svg>
+      </div>
+    </section>
+
+    <!-- ══ FULL-WIDTH PROMOTIONAL VISUAL STAGE + OVERLAPPING CARE TILES ═══ -->
+    <section class="pm-bg-ivory pb-5">
+      <div class="pm-stage-promo">
+        <div class="container">
+          <div class="row g-5 align-items-center">
+            <div class="col-12 col-lg-6 pm-reveal-up">
+              <span class="pm-hero-kicker mb-2">Meridian Pharmacy Care</span>
+              <h2 class="display-6 fw-bold text-white mb-3">Three Checks, Every Prescription.</h2>
+              <p class="text-white text-opacity-75 mb-4" style="max-width: 480px;">
+                Every prescription order is reviewed by a licensed pharmacist for dosage accuracy and potential drug interactions before temperature-controlled dispatch.
+              </p>
+              <a href="services.html" class="btn pm-btn-mint px-4 py-2">
+                Explore Healthcare Services <i class="bi bi-arrow-right"></i>
+              </a>
+            </div>
+            <div class="col-12 col-lg-6 pm-reveal-up pm-stagger-1">
+              <div class="pm-stage-photo">
+                <img src="assets/images/about-pharmacist.jpg" alt="Pharmacy Meridian pharmacist assisting a customer" loading="lazy">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container pm-stage-glass-grid">
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-3">
+          <div class="col pm-reveal-up">
+            <div class="pm-stage-tile">
+              <div>
+                <h3 class="h6 fw-bold mb-1">Express Dispatch</h3>
+                <p class="text-muted small mb-2">Under 4 hours delivery</p>
+                <a href="#popular-products" class="fw-semibold small" style="color: var(--pm-green-deep);">Shop Now →</a>
+              </div>
+              <img src="https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=250&q=80" alt="Express Dispatch" class="pm-offer-img" loading="lazy">
+            </div>
+          </div>
+          <div class="col pm-reveal-up pm-stagger-1">
+            <div class="pm-stage-tile">
+              <div>
+                <h3 class="h6 fw-bold mb-1">Pharmacist Review</h3>
+                <p class="text-muted small mb-2">3-step safety verification</p>
+                <a href="services.html" class="fw-semibold small" style="color: var(--pm-green-deep);">Upload Rx →</a>
+              </div>
+              <img src="assets/images/pharmacist-review.jpg" alt="Pharmacist Review" class="pm-offer-img" loading="lazy">
+            </div>
+          </div>
+          <div class="col pm-reveal-up pm-stagger-2">
+            <div class="pm-stage-tile">
+              <div>
+                <h3 class="h6 fw-bold mb-1">Home Monitoring</h3>
+                <p class="text-muted small mb-2">BP &amp; SpO2 devices</p>
+                <a href="categories.html?category=heart-bp" class="fw-semibold small" style="color: var(--pm-green-deep);">Explore →</a>
+              </div>
+              <img src="https://images.unsplash.com/photo-1584017911766-d451b3d0e843?auto=format&fit=crop&w=250&q=80" alt="Home Monitoring" class="pm-offer-img" loading="lazy">
+            </div>
+          </div>
+          <div class="col pm-reveal-up pm-stagger-3">
+            <div class="pm-stage-tile">
+              <div>
+                <h3 class="h6 fw-bold mb-1">Baby &amp; Skin Care</h3>
+                <p class="text-muted small mb-2">Gentle daily essentials</p>
+                <a href="categories.html?category=baby-maternal" class="fw-semibold small" style="color: var(--pm-green-deep);">Browse →</a>
+              </div>
+              <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=250&q=80" alt="Baby & Skin Care" class="pm-offer-img" loading="lazy">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ FLOATING STAGGERED BRAND GALLERY ═══════════════════════════════ -->
+    <section class="pm-brand-gallery">
+      <div class="container">
+        <div class="text-center pm-band-head pm-reveal-up">
+          <span class="pm-section-eyebrow">Healthcare Brands</span>
+          <h2 class="pm-section-heading mb-0">Explore Trusted Healthcare Brands</h2>
+        </div>
+
+        <div class="row row-cols-2 row-cols-md-3 row-cols-lg-5 g-3 pb-lg-4">
+          <div class="col pm-reveal-up">
+            <a href="categories.html" class="pm-brand-card">
+              <div class="pm-brand-card-img">
+                <img src="https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=400&q=80" alt="AstraZeneca products" loading="lazy">
+              </div>
+              <div class="pm-brand-card-name">AstraZeneca</div>
+            </a>
+          </div>
+          <div class="col pm-reveal-up pm-stagger-1">
+            <a href="categories.html" class="pm-brand-card pm-brand-stagger-down">
+              <div class="pm-brand-card-img">
+                <img src="https://images.unsplash.com/photo-1550572017-edd951b55104?auto=format&fit=crop&w=400&q=80" alt="Pfizer products" loading="lazy">
+              </div>
+              <div class="pm-brand-card-name">Pfizer</div>
+            </a>
+          </div>
+          <div class="col pm-reveal-up pm-stagger-2">
+            <a href="categories.html" class="pm-brand-card">
+              <div class="pm-brand-card-img">
+                <img src="https://images.unsplash.com/photo-1471864190281-a93a3070b6de?auto=format&fit=crop&w=400&q=80" alt="Novartis products" loading="lazy">
+              </div>
+              <div class="pm-brand-card-name">Novartis</div>
+            </a>
+          </div>
+          <div class="col pm-reveal-up pm-stagger-3">
+            <a href="categories.html" class="pm-brand-card pm-brand-stagger-down">
+              <div class="pm-brand-card-img">
+                <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=400&q=80" alt="GSK Pharma products" loading="lazy">
+              </div>
+              <div class="pm-brand-card-name">GSK Pharma</div>
+            </a>
+          </div>
+          <div class="col pm-reveal-up pm-stagger-4">
+            <a href="categories.html" class="pm-brand-card">
+              <div class="pm-brand-card-img">
+                <img src="https://images.unsplash.com/photo-1584017911766-d451b3d0e843?auto=format&fit=crop&w=400&q=80" alt="Moderna products" loading="lazy">
+              </div>
+              <div class="pm-brand-card-name">Moderna</div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ CONNECTED BENTO BENEFITS ARCHITECTURE ══════════════════════════ -->
+    <section id="why-meridian" class="pm-bento-section">
+      <div class="container">
+        <div class="pm-band-head pm-reveal-up">
+          <div class="pm-accent-rule" aria-hidden="true"></div>
+          <span class="pm-section-eyebrow">Our Commitments</span>
+          <h2 class="pm-section-heading mb-0">Why Choose Pharmacy Meridian?</h2>
+        </div>
+
+        <div class="row g-4 align-items-stretch">
+          <div class="col-12 col-lg-5 pm-reveal-up">
+            <div class="pm-bento-hero">
+              <div>
+                <div class="pm-why-icon mb-3"><i class="bi bi-shield-check"></i></div>
+                <h3 class="h4 fw-bold mb-2">Pharmacist Review</h3>
+                <p class="text-muted mb-0">100% human reviewed checks. Every prescription order is verified by a licensed pharmacist before packing.</p>
+              </div>
+              <div class="pt-4 mt-4 border-top small fw-semibold" style="color: var(--pm-green-deep);">
+                Reg. No. MP-2291 · Licensed Pharmacy
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-lg-7">
+            <div class="row g-4 h-100">
+              <div class="col-12 col-sm-6 pm-reveal-up pm-stagger-1">
+                <div class="pm-bento-tile">
+                  <div class="pm-why-icon mb-3"><i class="bi bi-patch-check"></i></div>
+                  <h3 class="h6 fw-bold mb-1">Authentic Products</h3>
+                  <p class="text-muted small mb-0">Direct from FDA partners.</p>
+                </div>
+              </div>
+              <div class="col-12 col-sm-6 pm-reveal-up pm-stagger-2">
+                <div class="pm-bento-tile">
+                  <div class="pm-why-icon mb-3"><i class="bi bi-truck"></i></div>
+                  <h3 class="h6 fw-bold mb-1">Convenient Delivery</h3>
+                  <p class="text-muted small mb-0">Under 4 hours dispatch.</p>
+                </div>
+              </div>
+              <div class="col-12 pm-reveal-up pm-stagger-3">
+                <div class="pm-bento-tile d-flex align-items-center justify-content-between gap-3">
+                  <div>
+                    <h3 class="h6 fw-bold mb-1">Secure Shopping</h3>
+                    <p class="text-muted small mb-0">HIPAA compliant logs for every prescription and order record.</p>
+                  </div>
+                  <div class="pm-why-icon"><i class="bi bi-lock"></i></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ IMMERSIVE OVERLAPPING TESTIMONIAL SPOTLIGHT ════════════════════ -->
+    <section class="pm-spotlight-section">
+      <div class="container">
+        <div class="pm-spotlight-card pm-reveal-up">
+          <div class="row g-4 align-items-center">
+            <div class="col-12 col-lg-7">
+              <span class="pm-section-eyebrow">Customer Testimonial</span>
+              <blockquote class="pm-spotlight-quote my-3">
+                "They flagged an interaction with something I was already taking, before it even shipped. First time a pharmacy actually caught that."
+              </blockquote>
+              <div class="small fw-semibold mb-4" style="color: var(--pm-green-deep);">
+                — Anjali R. – Verified Customer
+              </div>
+              <a href="#popular-products" class="btn pm-btn-green">
+                Explore Products <i class="bi bi-arrow-right"></i>
+              </a>
+            </div>
+            <div class="col-12 col-lg-5">
+              <div class="pm-testimonial-img">
+                <img src="assets/images/promo-healthcare.jpg" alt="Pharmacy Meridian healthcare essentials" loading="lazy">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Reusable Footer Component -->
+  <div id="footer-container"></div>
+
+  <!-- Cart Offcanvas Drawer -->
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="cartOffcanvas" aria-labelledby="cartOffcanvasLabel">
+    <div class="offcanvas-header border-bottom">
+      <h5 class="offcanvas-title fw-bold d-flex align-items-center gap-2" id="cartOffcanvasLabel">
+        <i class="bi bi-bag" style="color: var(--pm-green-deep);"></i> Your Cart
+      </h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column">
+      <div id="cartItemsList" class="flex-grow-1 overflow-auto"></div>
+      <div class="border-top pt-3 mt-3">
+        <div class="d-flex justify-content-between small mb-2">
+          <span class="text-muted">PRESCRIPTION CHECK:</span>
+          <span id="cartPrescriptionWarning">NOT REQUIRED</span>
+        </div>
+        <div class="d-flex justify-content-between align-items-center mb-3">
+          <span class="fw-semibold">Estimated Total</span>
+          <span class="fs-5 fw-bold" id="cartEstimatedTotal">₹0</span>
+        </div>
+        <button type="button" id="cartCheckoutBtn" class="btn pm-btn-green w-100">
+          Secure Checkout <i class="bi bi-arrow-right"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>

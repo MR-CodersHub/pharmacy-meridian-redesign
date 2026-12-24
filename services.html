@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pharmacy Meridian Healthcare Services — Prescription Upload, Pharmacist Review & Verification, and Medicine Packing & Delivery.">
+  <title>Healthcare Services — Pharmacy Meridian</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/editorial.css">
+  <link rel="stylesheet" href="css/services.css">
+</head>
+<body>
+
+  <div id="navbar-container"></div>
+
+  <main>
+    <!-- ══ SECTION 01: SERVICES HERO — CONNECTED CARE JOURNEY ════════════ -->
+    <section class="pm-srv-hero" id="srvHeroJourney">
+      <div class="pm-srv-hero-band" aria-hidden="true"></div>
+      <div class="container position-relative" style="z-index: 2;">
+        <div class="row g-5 align-items-center">
+          <div class="col-12 col-lg-5 pm-reveal-up">
+            <span class="pm-section-eyebrow">Pharmacy Meridian Services</span>
+            <h1 class="pm-srv-hero-title">Every Step of Your Pharmacy Journey, Connected.</h1>
+            <p class="pm-section-sub mb-4" style="max-width: 490px;">
+              From prescription submission to pharmacist review and careful medicine fulfilment, explore the services that support your pharmacy experience.
+            </p>
+            <div class="d-flex flex-wrap gap-3">
+              <a href="#explore-services" class="btn pm-btn-green px-4 py-2">
+                Explore Services <i class="bi bi-arrow-right"></i>
+              </a>
+              <button type="button" class="btn btn-outline-secondary rounded-pill px-4 py-2 open-rx-modal-btn">
+                <i class="bi bi-upload me-1"></i> Upload Prescription
+              </button>
+            </div>
+          </div>
+
+          <div class="col-12 col-lg-7">
+            <div class="pm-srv-journey-stage" id="srvJourneyStage">
+              <!-- Layered Back Panel -->
+              <div class="pm-srv-stage-backdrop" aria-hidden="true"></div>
+
+              <!-- Custom SVG Pathway Flowing Around the Pharmacist Image -->
+              <svg class="pm-srv-pathway-svg d-none d-lg-block" viewBox="0 0 660 470" fill="none" aria-hidden="true">
+                <path class="pm-srv-path-base" d="M72,96 C155,22 390,14 495,88 C610,168 610,315 485,392 C365,464 175,428 112,356" />
+                <path class="pm-srv-path-draw" d="M72,96 C155,22 390,14 495,88 C610,168 610,315 485,392 C365,464 175,428 112,356" />
+                <path class="pm-srv-path-pulse" d="M72,96 C155,22 390,14 495,88 C610,168 610,315 485,392 C365,464 175,428 112,356" />
+              </svg>
+
+              <!-- Irregular Organic-Masked Pharmacist Photograph -->
+              <div class="pm-srv-organic-photo">
+                <img src="assets/images/pharmacist-review.jpg" alt="Licensed pharmacist reviewing prescription details">
+              </div>
+
+              <!-- Three Connected Numbered Stages -->
+              <div class="pm-srv-stage-nodes">
+                <a href="service-details.html?service=prescription-upload" class="pm-srv-stage-node pm-srv-node-1 active" data-srv-stage="0">
+                  <span class="pm-srv-node-num">01</span>
+                  <div class="pm-srv-node-body">
+                    <span class="pm-srv-node-title">Prescription Upload</span>
+                    <span class="pm-srv-node-sub">Photo or PDF submission</span>
+                  </div>
+                  <span class="pm-srv-node-icon"><i class="bi bi-file-earmark-medical"></i></span>
+                </a>
+
+                <a href="service-details.html?service=pharmacist-review" class="pm-srv-stage-node pm-srv-node-2" data-srv-stage="1">
+                  <span class="pm-srv-node-num">02</span>
+                  <div class="pm-srv-node-body">
+                    <span class="pm-srv-node-title">Pharmacist Review</span>
+                    <span class="pm-srv-node-sub">Licensed verification</span>
+                  </div>
+                  <span class="pm-srv-node-icon"><i class="bi bi-shield-check"></i></span>
+                </a>
+
+                <a href="service-details.html?service=medicine-delivery" class="pm-srv-stage-node pm-srv-node-3" data-srv-stage="2">
+                  <span class="pm-srv-node-num">03</span>
+                  <div class="pm-srv-node-body">
+                    <span class="pm-srv-node-title">Medicine Packing &amp; Delivery</span>
+                    <span class="pm-srv-node-sub">Temperature-safe dispatch</span>
+                  </div>
+                  <span class="pm-srv-node-icon"><i class="bi bi-box-seam"></i></span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Connected Pathway Bottom Transition Leading into Service Cards -->
+      <div class="pm-srv-hero-connector" aria-hidden="true">
+        <svg viewBox="0 0 1440 76" preserveAspectRatio="none">
+          <path class="pm-srv-conn-bg" d="M0,36 L580,36 C650,36 690,72 720,72 C750,72 790,36 860,36 L1440,36 L1440,76 L0,76 Z"></path>
+          <path class="pm-srv-conn-line" d="M0,36 L580,36 C650,36 690,72 720,72 C750,72 790,36 860,36 L1440,36"></path>
+          <circle cx="720" cy="64" r="5" fill="#134E2E" />
+        </svg>
+      </div>
+    </section>
+
+    <!-- ══ SECTION 02: CONNECTED CARE (UNIQUE EDITORIAL COMPOSITION) ═════ -->
+    <section class="pm-srv-intro-section">
+      <div class="pm-srv-intro-orb" aria-hidden="true"></div>
+      <div class="container position-relative" style="z-index: 2;">
+        <div class="row g-5 align-items-center">
+          <div class="col-12 col-lg-7 pm-reveal-up">
+            <div class="pm-accent-rule" aria-hidden="true"></div>
+            <span class="pm-section-eyebrow">Connected Care</span>
+            <h2 class="pm-srv-intro-title mb-3">More Than a Shopping Experience.</h2>
+            <p class="mb-4" style="font-size: 1.06rem; max-width: 580px;">
+              Accessing medicines involves more than choosing a product. Pharmacy Meridian brings together prescription submission, professional pharmacist review and medicine fulfilment into a connected customer journey.
+            </p>
+
+            <!-- Connected 3-Node Visual Rail -->
+            <div class="pm-connected-rail mb-4">
+              <div class="pm-connected-node">
+                <span class="pm-connected-num">01</span>
+                <div>
+                  <div class="fw-bold small">Prescription Intake</div>
+                  <div class="text-muted" style="font-size: 0.76rem;">Submit photo or PDF</div>
+                </div>
+              </div>
+              <span class="pm-connected-arrow d-none d-sm-inline-flex" aria-hidden="true"><i class="bi bi-arrow-right"></i></span>
+              <div class="pm-connected-node">
+                <span class="pm-connected-num">02</span>
+                <div>
+                  <div class="fw-bold small">Pharmacist Review</div>
+                  <div class="text-muted" style="font-size: 0.76rem;">Dosage &amp; interaction check</div>
+                </div>
+              </div>
+              <span class="pm-connected-arrow d-none d-sm-inline-flex" aria-hidden="true"><i class="bi bi-arrow-right"></i></span>
+              <div class="pm-connected-node">
+                <span class="pm-connected-num">03</span>
+                <div>
+                  <div class="fw-bold small">Safe Fulfilment</div>
+                  <div class="text-muted" style="font-size: 0.76rem;">Temperature-safe packing</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-lg-5 pm-reveal-up pm-stagger-1">
+            <div class="pm-connected-visual">
+              <div class="pm-connected-arch">
+                <img src="assets/images/about-story-care.jpg" alt="Careful review of medicine instructions" loading="lazy">
+              </div>
+              <div class="pm-connected-callout">
+                <div class="d-flex align-items-center gap-2 mb-1">
+                  <span class="pm-announce-dot" aria-hidden="true"></span>
+                  <span class="small fw-bold text-uppercase" style="letter-spacing: 0.05em; color: var(--pm-mint-bright);">Connected Customer Journey</span>
+                </div>
+                <p class="small text-white text-opacity-85 mb-0">
+                  Each stage is structured so customers understand what information is required, how verification works, and how authorized orders are prepared.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ SECTION 03: EXPLORE OUR SERVICES (3 ASYMMETRIC CLICKABLE CARDS) ══ -->
+    <section id="explore-services" class="pm-srv-cards-section">
+      <div class="container">
+        <div class="pm-band-head pm-reveal-up">
+          <span class="pm-section-eyebrow">Core Offerings</span>
+          <h2 class="pm-section-heading mb-1">Discover Our Pharmacy Services.</h2>
+          <p class="pm-section-sub">Explore the different stages of your pharmacy experience and understand how each service works.</p>
+        </div>
+
+        <div class="row g-4" id="servicesCardsGrid">
+          <!-- Populated dynamically by js/services.js from js/services-data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ SECTION 04: HOW THE SERVICES CONNECT ══════════════════════════ -->
+    <section class="pm-srv-journey-section">
+      <div class="container">
+        <div class="text-center pm-band-head pm-reveal-up">
+          <span class="pm-section-eyebrow">Connected Workflow</span>
+          <h2 class="pm-section-heading mb-1">One Connected Journey, Three Important Stages.</h2>
+          <p class="pm-section-sub mx-auto" style="max-width: 560px;">From prescription intake to pharmacist verification and safe medicine fulfilment.</p>
+        </div>
+
+        <div class="pm-approach-track">
+          <svg class="pm-approach-svg-line pm-flow-inline pm-reveal-up d-none d-lg-block" viewBox="0 0 1000 44" preserveAspectRatio="none" aria-hidden="true">
+            <path class="pm-flow-path" d="M40,22 C240,4 380,40 500,22 C620,4 760,40 960,22"></path>
+          </svg>
+          <div class="row g-4">
+            <div class="col-12 col-lg-4 pm-reveal-up">
+              <div class="pm-approach-step">
+                <div class="pm-approach-num">01</div>
+                <h3 class="h5 fw-bold mb-2">Submit Your Prescription</h3>
+                <p class="text-muted small mb-0">
+                  Provide your prescription photo or PDF and the requested contact details through the upload interface.
+                </p>
+              </div>
+            </div>
+            <div class="col-12 col-lg-4 pm-reveal-up pm-stagger-1">
+              <div class="pm-approach-step">
+                <div class="pm-approach-num">02</div>
+                <h3 class="h5 fw-bold mb-2">Pharmacist Review</h3>
+                <p class="text-muted small mb-0">
+                  The prescription is reviewed by a licensed pharmacist, including relevant dosage and interaction checks as described by the existing service.
+                </p>
+              </div>
+            </div>
+            <div class="col-12 col-lg-4 pm-reveal-up pm-stagger-2">
+              <div class="pm-approach-step">
+                <div class="pm-approach-num">03</div>
+                <h3 class="h5 fw-bold mb-2">Packing &amp; Delivery</h3>
+                <p class="text-muted small mb-0">
+                  Once the applicable verification and ordering process is completed, the medicines are safely packed and prepared for delivery.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ SECTION 05: WHY EACH STEP MATTERS ═════════════════════════════ -->
+    <section class="pm-srv-matters-section">
+      <div class="container">
+        <div class="pm-band-head pm-reveal-up">
+          <div class="pm-accent-rule" aria-hidden="true"></div>
+          <span class="pm-section-eyebrow">Service Purpose</span>
+          <h2 class="pm-section-heading mb-0">Why Each Stage Matters</h2>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-12 col-md-4 pm-reveal-up">
+            <div class="pm-bento-tile">
+              <div class="pm-why-icon mb-3"><i class="bi bi-file-earmark-check"></i></div>
+              <h3 class="h5 fw-bold mb-2">Accurate Submission</h3>
+              <p class="text-muted small mb-0">
+                Clear prescription information and complete customer details help begin the review process.
+              </p>
+            </div>
+          </div>
+          <div class="col-12 col-md-4 pm-reveal-up pm-stagger-1">
+            <div class="pm-bento-tile">
+              <div class="pm-why-icon mb-3"><i class="bi bi-shield-check"></i></div>
+              <h3 class="h5 fw-bold mb-2">Professional Verification</h3>
+              <p class="text-muted small mb-0">
+                Appropriate pharmacist review helps ensure prescription-related requirements are considered before applicable medicines are authorized.
+              </p>
+            </div>
+          </div>
+          <div class="col-12 col-md-4 pm-reveal-up pm-stagger-2">
+            <div class="pm-bento-tile">
+              <div class="pm-why-icon mb-3"><i class="bi bi-box-seam"></i></div>
+              <h3 class="h5 fw-bold mb-2">Careful Fulfilment</h3>
+              <p class="text-muted small mb-0">
+                Proper packing and delivery handling help maintain an organized medicine fulfilment experience.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ SECTION 06: PRESCRIPTION UPLOAD CTA ═══════════════════════════ -->
+    <section class="pm-srv-rx-cta">
+      <div class="container">
+        <div class="row g-5 align-items-center">
+          <div class="col-12 col-lg-7 pm-reveal-up">
+            <span class="pm-hero-kicker mb-2">Start Your Submission</span>
+            <h2 class="pm-section-heading text-white mb-3">Have a Prescription? Start Here.</h2>
+            <p class="text-white text-opacity-85 mb-3" style="max-width: 540px;">
+              Submit a photo or PDF of your doctor's prescription and provide the necessary details to begin the pharmacist review process.
+            </p>
+            <p class="small text-white text-opacity-75 mb-4">
+              Accepted formats in the upload interface: JPG, PNG, or PDF (Max 10MB).
+            </p>
+            <button type="button" class="btn pm-btn-mint px-4 py-2 open-rx-modal-btn">
+              <i class="bi bi-upload me-1"></i> Upload Prescription
+            </button>
+          </div>
+          <div class="col-12 col-lg-5 pm-reveal-up pm-stagger-1">
+            <div class="pm-stage-photo">
+              <img src="assets/images/about-story-care.jpg" alt="Prescription document preparation" loading="lazy">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ SECTION 07: CLARITY AT EVERY STAGE ════════════════════════════ -->
+    <section class="pm-srv-clarity-section">
+      <div class="container">
+        <div class="pm-band-head pm-reveal-up">
+          <span class="pm-section-eyebrow">Service Principles</span>
+          <h2 class="pm-section-heading mb-0">Clarity at Every Stage.</h2>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-12 col-md-6 col-lg-4 pm-reveal-up">
+            <div class="pm-bento-tile">
+              <h3 class="h6 fw-bold mb-1">Clear submission requirements</h3>
+              <p class="text-muted small mb-0">Customers know upfront what contact details, delivery address, and file formats are needed.</p>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4 pm-reveal-up pm-stagger-1">
+            <div class="pm-bento-tile">
+              <h3 class="h6 fw-bold mb-1">Appropriate pharmacist involvement</h3>
+              <p class="text-muted small mb-0">Prescription-required medicines go through licensed pharmacist review rather than unverified dispatch.</p>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4 pm-reveal-up pm-stagger-2">
+            <div class="pm-bento-tile">
+              <h3 class="h6 fw-bold mb-1">Transparent prescription requirements</h3>
+              <p class="text-muted small mb-0">Products display clear OTC or RX Required indicators across the store.</p>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 pm-reveal-up pm-stagger-1">
+            <div class="pm-bento-tile">
+              <h3 class="h6 fw-bold mb-1">Organized medicine packing</h3>
+              <p class="text-muted small mb-0">Verified items are packed safely in temperature-controlled packaging.</p>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 pm-reveal-up pm-stagger-2">
+            <div class="pm-bento-tile">
+              <h3 class="h6 fw-bold mb-1">Convenient delivery experience</h3>
+              <p class="text-muted small mb-0">Doorstep delivery arranged after confirmation, with under-4-hour dispatch for eligible orders.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ SECTION 08: SERVICES FAQ ══════════════════════════════════════ -->
+    <section id="faq" class="pm-srv-faq-section">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-12 col-lg-5 pm-reveal-up">
+            <div class="pm-accent-rule" aria-hidden="true"></div>
+            <span class="pm-section-eyebrow">Service FAQ</span>
+            <h2 class="pm-section-heading mb-3">Questions About Our Pharmacy Services</h2>
+            <p class="pm-section-sub">Answers based on Pharmacy Meridian's actual upload, verification, and packing workflow.</p>
+          </div>
+
+          <div class="col-12 col-lg-7 pm-reveal-up pm-stagger-1">
+            <div class="accordion pm-accordion" id="srvFaqAccordion">
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#srvFaq1" aria-expanded="true" aria-controls="srvFaq1">
+                    1. How do I upload my prescription?
+                  </button>
+                </h3>
+                <div id="srvFaq1" class="accordion-collapse collapse show" data-bs-parent="#srvFaqAccordion">
+                  <div class="accordion-body">
+                    Click <strong>Upload Prescription</strong> on this page, enter your name, phone number, and delivery address, attach your prescription file, and submit.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#srvFaq2" aria-expanded="false" aria-controls="srvFaq2">
+                    2. Which prescription file formats are accepted?
+                  </button>
+                </h3>
+                <div id="srvFaq2" class="accordion-collapse collapse" data-bs-parent="#srvFaqAccordion">
+                  <div class="accordion-body">
+                    The upload form accepts JPG, PNG, and PDF files up to 10MB.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#srvFaq3" aria-expanded="false" aria-controls="srvFaq3">
+                    3. What happens after I submit my prescription?
+                  </button>
+                </h3>
+                <div id="srvFaq3" class="accordion-collapse collapse" data-bs-parent="#srvFaqAccordion">
+                  <div class="accordion-body">
+                    Your submission enters pharmacist verification. Our team contacts you at the submitted phone number to confirm medication pricing and dispatch timing.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#srvFaq4" aria-expanded="false" aria-controls="srvFaq4">
+                    4. Who reviews my prescription?
+                  </button>
+                </h3>
+                <div id="srvFaq4" class="accordion-collapse collapse" data-bs-parent="#srvFaqAccordion">
+                  <div class="accordion-body">
+                    A licensed pharmacist reviews your prescription, checks dosage and potential interactions, and authorizes applicable medicines.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#srvFaq5" aria-expanded="false" aria-controls="srvFaq5">
+                    5. Can every medicine be ordered without a prescription?
+                  </button>
+                </h3>
+                <div id="srvFaq5" class="accordion-collapse collapse" data-bs-parent="#srvFaqAccordion">
+                  <div class="accordion-body">
+                    No. Over-the-counter (OTC) items can be added directly to your cart, while items marked <strong>RX REQUIRED</strong> require a valid prescription.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#srvFaq6" aria-expanded="false" aria-controls="srvFaq6">
+                    6. How are medicines packed?
+                  </button>
+                </h3>
+                <div id="srvFaq6" class="accordion-collapse collapse" data-bs-parent="#srvFaqAccordion">
+                  <div class="accordion-body">
+                    Medicines are packed safely in temperature-controlled packaging before dispatch.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#srvFaq7" aria-expanded="false" aria-controls="srvFaq7">
+                    7. Does under-four-hour dispatch mean delivery within four hours?
+                  </button>
+                </h3>
+                <div id="srvFaq7" class="accordion-collapse collapse" data-bs-parent="#srvFaqAccordion">
+                  <div class="accordion-body">
+                    No. Under-four-hour dispatch refers to how quickly an order leaves the pharmacy after confirmation; final doorstep delivery time depends on location and courier transit.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#srvFaq8" aria-expanded="false" aria-controls="srvFaq8">
+                    8. What should I do if my prescription needs clarification?
+                  </button>
+                </h3>
+                <div id="srvFaq8" class="accordion-collapse collapse" data-bs-parent="#srvFaqAccordion">
+                  <div class="accordion-body">
+                    Ensure your phone number is accurate when submitting, or reach out via the Contact page if you need to provide updated prescription details.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ SECTION 09: FINAL CTA ═════════════════════════════════════════ -->
+    <section class="pm-srv-final-cta">
+      <div class="container">
+        <div class="pm-about-cta-box pm-reveal-up" style="background: linear-gradient(135deg, #134E2E 0%, #1E633D 100%); color: #fff; border-radius: 28px; padding: 52px 44px;">
+          <div class="row g-4 align-items-center justify-content-between">
+            <div class="col-12 col-lg-7">
+              <h2 class="pm-section-heading text-white mb-2">Your Pharmacy Journey, Made Easier.</h2>
+              <p class="text-white text-opacity-75 mb-0">
+                Explore the services available through Pharmacy Meridian and take the next step in your medicine ordering experience.
+              </p>
+            </div>
+            <div class="col-12 col-lg-5 d-flex flex-wrap justify-content-lg-end gap-3">
+              <button type="button" class="btn pm-btn-mint px-4 py-2 open-rx-modal-btn">
+                Upload Prescription
+              </button>
+              <a href="categories.html" class="btn pm-btn-outline-light px-4 py-2">
+                Explore Categories
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-container"></div>
+
+  <!-- Cart Offcanvas Drawer -->
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="cartOffcanvas" aria-labelledby="cartOffcanvasLabel">
+    <div class="offcanvas-header border-bottom">
+      <h5 class="offcanvas-title fw-bold d-flex align-items-center gap-2" id="cartOffcanvasLabel">
+        <i class="bi bi-bag" style="color: var(--pm-green-deep);"></i> Your Cart
+      </h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column">
+      <div id="cartItemsList" class="flex-grow-1 overflow-auto"></div>
+      <div class="border-top pt-3 mt-3">
+        <div class="d-flex justify-content-between small mb-2">
+          <span class="text-muted">PRESCRIPTION CHECK:</span>
+          <span id="cartPrescriptionWarning">NOT REQUIRED</span>
+        </div>
+        <div class="d-flex justify-content-between align-items-center mb-3">
+          <span class="fw-semibold">Estimated Total</span>
+          <span class="fs-5 fw-bold" id="cartEstimatedTotal">₹0</span>
+        </div>
+        <button type="button" id="cartCheckoutBtn" class="btn pm-btn-green w-100">
+          Secure Checkout <i class="bi bi-arrow-right"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Prescription Upload Modal -->
+  <div class="modal fade" id="rxUploadModal" tabindex="-1" aria-labelledby="rxUploadModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content rounded-4 border-0 shadow-lg">
+        <div class="modal-header border-bottom">
+          <div>
+            <h5 class="modal-title fw-bold" id="rxUploadModalLabel">Upload Prescription for Home Delivery</h5>
+            <p class="text-muted small mb-0">Licensed pharmacist verification &amp; direct doorstep dispatch.</p>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4">
+          <div id="rxModalFormView">
+            <form id="globalRxForm" class="row g-3">
+              <div class="col-12 col-md-6">
+                <label class="form-label small fw-semibold" for="rxModalName">Full Name *</label>
+                <input type="text" id="rxModalName" class="form-control" placeholder="e.g. Anjali R." required>
+              </div>
+              <div class="col-12 col-md-6">
+                <label class="form-label small fw-semibold" for="rxModalPhone">Phone Number *</label>
+                <input type="tel" id="rxModalPhone" class="form-control" placeholder="+91 98765 43210" required>
+              </div>
+              <div class="col-12">
+                <label class="form-label small fw-semibold" for="rxModalAddress">Delivery Street Address *</label>
+                <input type="text" id="rxModalAddress" class="form-control" placeholder="House/Flat No., Street, Building Name" required>
+              </div>
+              <div class="col-12 col-md-6">
+                <label class="form-label small fw-semibold" for="rxModalCity">City / Neighborhood *</label>
+                <input type="text" id="rxModalCity" class="form-control" placeholder="e.g. Bengaluru" required>
+              </div>
+              <div class="col-12 col-md-6">
+                <label class="form-label small fw-semibold" for="rxModalPincode">Pincode / Zip Code *</label>
+                <input type="text" id="rxModalPincode" class="form-control" placeholder="e.g. 560001" required>
+              </div>
+              <div class="col-12">
+                <label class="form-label small fw-semibold">Attach Prescription Image or PDF *</label>
+                <div id="rxModalDropzone" class="pm-rx-dropzone">
+                  <i class="bi bi-cloud-arrow-up fs-2 d-block mb-1" style="color: var(--pm-green-deep);"></i>
+                  <span id="rxFileLabel" class="fw-semibold d-block" style="color: var(--pm-green-deep);">Click or Drag &amp; Drop Prescription</span>
+                  <span class="small text-muted">JPG, PNG or PDF (Max 10MB)</span>
+                  <input type="file" id="rxModalFile" class="d-none" accept="image/*,.pdf">
+                </div>
+              </div>
+              <div class="col-12">
+                <label class="form-label small fw-semibold" for="rxModalNotes">Medications or Pharmacist Notes</label>
+                <textarea id="rxModalNotes" class="form-control" rows="2" placeholder="Optional notes for the reviewing pharmacist..."></textarea>
+              </div>
+              <div class="col-12 mt-4">
+                <button type="submit" class="btn pm-btn-green w-100">
+                  Submit Order for Home Delivery <i class="bi bi-arrow-right"></i>
+                </button>
+              </div>
+            </form>
+          </div>
+          <div id="rxModalSuccessView" class="d-none text-center py-3">
+            <h4 class="fw-bold mb-2">Prescription Order Submitted!</h4>
+            <p class="text-muted small mx-auto mb-3" style="max-width: 440px;">
+              Our licensed pharmacist is reviewing your prescription. We will contact you at <strong id="rxSuccessPhone"></strong> to confirm medication pricing &amp; dispatch timing.
+            </p>
+            <div class="p-3 rounded-3 bg-light border text-start small mb-4">
+              <div><strong>Delivery Address:</strong> <span id="rxSuccessAddress"></span></div>
+              <div class="mt-1"><strong>Status:</strong> <span class="fw-semibold" style="color: var(--pm-green-deep);">Pharmacist Verification Active</span></div>
+            </div>
+            <button type="button" class="btn pm-btn-green px-4" data-bs-dismiss="modal">Done</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/services-data.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/services.js"></script>
+</body>
+</html>

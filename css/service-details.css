@@ -1,0 +1,91 @@
+/* ==========================================================================
+   Pharmacy Meridian — Individual Service Details Page
+   ========================================================================== */
+
+.pm-sd-breadcrumb-bar {
+  background-color: var(--pm-surface-mint);
+  border-bottom: 1px solid var(--pm-border);
+  padding: 12px 0;
+  font-size: 0.84rem;
+}
+
+.pm-sd-breadcrumb-bar a {
+  color: var(--pm-green-deep);
+  font-weight: 600;
+}
+
+.pm-sd-hero {
+  background-color: var(--pm-warm-white);
+  padding: 64px 0 88px;
+}
+
+.pm-sd-hero-img {
+  border-radius: 26px 56px 26px 26px;
+  overflow: hidden;
+  aspect-ratio: 4 / 3;
+  border: 1px solid var(--pm-border);
+  box-shadow: 0 22px 48px rgba(19, 78, 46, 0.12);
+}
+
+.pm-sd-hero-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.pm-sd-explain {
+  background-color: var(--pm-white);
+  padding: 88px 0;
+}
+
+.pm-sd-info-card {
+  background-color: var(--pm-warm-white);
+  border: 1px solid var(--pm-border);
+  border-radius: 20px;
+  padding: 26px;
+  height: 100%;
+}
+
+.pm-sd-workflow {
+  background-color: var(--pm-surface-cream);
+  padding: 92px 0;
+  border-top-left-radius: 64px;
+}
+
+.pm-sd-step-card {
+  background-color: var(--pm-white);
+  border: 1px solid var(--pm-border);
+  border-radius: 20px;
+  padding: 26px 22px;
+  height: 100%;
+}
+
+.pm-sd-know {
+  background-color: var(--pm-white);
+  padding: 88px 0;
+}
+
+.pm-sd-related {
+  background-color: var(--pm-surface-mint);
+  padding: 88px 0;
+}
+
+.pm-sd-faq {
+  background-color: var(--pm-warm-white);
+  padding: 88px 0;
+}
+
+@media (max-width: 991.98px) {
+  .pm-sd-workflow {
+    border-top-left-radius: 32px;
+  }
+
+  .pm-sd-hero,
+  .pm-sd-explain,
+  .pm-sd-workflow,
+  .pm-sd-know,
+  .pm-sd-related,
+  .pm-sd-faq {
+    padding: 60px 0;
+  }
+}

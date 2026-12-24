@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pharmacy Meridian Health Hub — Educational articles on medicine awareness, everyday wellness, home monitoring, baby care, hygiene, and hydration.">
+  <title>Health Hub — Pharmacy Meridian</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/editorial.css">
+  <link rel="stylesheet" href="css/categories.css">
+  <link rel="stylesheet" href="css/health-hub.css">
+</head>
+<body>
+
+  <div id="navbar-container"></div>
+
+  <main>
+    <!-- ══ SECTION 01: HEALTH HUB HERO — EDITORIAL MAGAZINE COVER ════════ -->
+    <section class="pm-hh-hero" id="hhHeroMagazine">
+      <div class="pm-hh-editorial-band" aria-hidden="true"></div>
+      <div class="pm-hh-vertical-label d-none d-xl-flex" aria-hidden="true">
+        <span>VOL. 01 · HEALTHCARE JOURNAL</span>
+      </div>
+
+      <div class="container position-relative" style="z-index: 2;">
+        <div class="row g-5 align-items-center">
+          <div class="col-12 col-lg-6">
+            <div class="pm-hh-masthead pm-reveal-up">
+              <span class="pm-hh-masthead-line" aria-hidden="true"></span>
+              <span class="pm-section-eyebrow mb-0">Pharmacy Meridian / Health Hub</span>
+            </div>
+
+            <h1 class="pm-hh-hero-title pm-hh-stagger-1">
+              Knowledge That Makes a Difference to Everyday Health.
+            </h1>
+
+            <p class="pm-section-sub mb-4 pm-hh-stagger-2" style="max-width: 510px;">
+              Discover carefully curated healthcare awareness articles, everyday wellness insights and useful information to help you make informed decisions.
+            </p>
+
+            <div class="d-flex flex-wrap gap-3 mb-4 pm-hh-stagger-3">
+              <a href="#latest-articles" class="btn pm-btn-green px-4 py-2">
+                Explore Articles <i class="bi bi-arrow-right"></i>
+              </a>
+              <a href="#health-topics" class="btn btn-outline-secondary rounded-pill px-4 py-2">
+                Browse Topics
+              </a>
+            </div>
+
+            <!-- Animated Reading-Progress Rule & Editorial Issue Markers -->
+            <div class="pm-hh-editorial-footer pm-hh-stagger-4">
+              <div class="pm-hh-reading-track" aria-hidden="true">
+                <span class="pm-hh-reading-bar"></span>
+              </div>
+              <div class="pm-hh-markers">
+                <span><strong>01</strong> Medicine Awareness</span>
+                <span><strong>02</strong> Everyday Wellness</span>
+                <span><strong>03</strong> Health Monitoring</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-lg-6">
+            <div class="pm-hh-cover-composition" id="hhCoverComposition">
+              <div class="pm-hh-cover-frame" aria-hidden="true"></div>
+
+              <div class="pm-hh-cover-photo" id="hhCoverPhoto">
+                <img src="assets/images/about-story-care.jpg" alt="Pharmacist holding medicine packaging and reviewing printed label information">
+                <span class="pm-hh-issue-tag">Featured Cover Read</span>
+              </div>
+
+              <!-- Overlapping Featured-Article Panel (Actual Featured Article from blogs-data.js) -->
+              <article class="pm-hh-cover-panel">
+                <div class="pm-hh-panel-meta">
+                  <span class="pm-hh-panel-num">01</span>
+                  <span class="pm-hh-panel-cat">Medicine Awareness</span>
+                  <span class="pm-hh-panel-time"><i class="bi bi-clock"></i> 5 min read</span>
+                </div>
+                <h2 class="pm-hh-panel-title">
+                  Understanding Medicine Labels: What Should You Look For?
+                </h2>
+                <p class="pm-hh-panel-excerpt">
+                  Learn how to read active ingredients, expiry dates, storage instructions, and prescription indicators on medicine packaging.
+                </p>
+                <div class="d-flex align-items-center justify-content-between gap-3 pt-2 border-top">
+                  <span class="small text-muted">Updated 2026-12-20</span>
+                  <a href="blog-details.html?article=understanding-medicine-labels" class="pm-hh-read-link">
+                    Read Article <i class="bi bi-arrow-right"></i>
+                  </a>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Asymmetric Editorial Bottom Transition -->
+      <div class="pm-hh-hero-bottom" aria-hidden="true">
+        <div class="pm-hh-bottom-step"></div>
+      </div>
+    </section>
+
+    <!-- ══ SECTION 02: HEALTH TOPICS NAVIGATION ══════════════════════════ -->
+    <section id="health-topics" class="pm-hh-topics-section">
+      <div class="container">
+        <div class="pm-band-head pm-reveal-up">
+          <span class="pm-section-eyebrow">Editorial Topics</span>
+          <h2 class="pm-section-heading mb-1">Explore Health Topics.</h2>
+          <p class="pm-section-sub">Select a topic to filter articles across the Health Hub.</p>
+        </div>
+
+        <div class="row g-3" id="healthTopicsNav"></div>
+      </div>
+    </section>
+
+    <!-- ══ SECTION 03: FEATURED ARTICLE / EDITOR'S PICK ══════════════════ -->
+    <section class="pm-hh-featured-section">
+      <div class="container">
+        <div class="pm-band-head pm-reveal-up">
+          <div class="pm-accent-rule" aria-hidden="true"></div>
+          <span class="pm-section-eyebrow">Editor's Pick</span>
+          <h2 class="pm-section-heading mb-0">Featured Read.</h2>
+        </div>
+
+        <div id="featuredArticleWrap"></div>
+      </div>
+    </section>
+
+    <!-- ══ SECTION 04: LATEST ARTICLES (SEARCH + FILTER + 9 ARTICLES) ════ -->
+    <section id="latest-articles" class="pm-hh-articles-section">
+      <div class="container">
+        <div class="d-flex flex-column flex-lg-row justify-content-between align-items-lg-end gap-3 pm-band-head pm-reveal-up">
+          <div>
+            <span class="pm-section-eyebrow">Article Library</span>
+            <h2 class="pm-section-heading mb-1">Fresh Insights for Everyday Health.</h2>
+            <p class="pm-section-sub">Discover useful information and practical knowledge across everyday healthcare topics.</p>
+          </div>
+          <div class="d-flex flex-wrap gap-2">
+            <div class="input-group input-group-sm" style="width: 240px;">
+              <span class="input-group-text bg-white"><i class="bi bi-search"></i></span>
+              <input type="search" id="healthHubSearch" class="form-control" placeholder="Search articles or tags...">
+            </div>
+            <select id="healthHubSort" class="form-select form-select-sm" style="width: 170px;" aria-label="Sort articles">
+              <option value="newest">Sort: Newest</option>
+              <option value="reading-asc">Quickest Reads</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4" id="latestArticlesGrid"></div>
+      </div>
+    </section>
+
+    <!-- ══ SECTION 05: BROWSE BY HEALTH TOPICS GALLERY ═══════════════════ -->
+    <section class="pm-hh-gallery-section">
+      <div class="container">
+        <div class="pm-band-head pm-reveal-up">
+          <span class="pm-section-eyebrow">Visual Directory</span>
+          <h2 class="pm-section-heading mb-0">Browse by Health Topics</h2>
+        </div>
+
+        <div class="row g-3" id="topicGalleryGrid"></div>
+      </div>
+    </section>
+
+    <!-- ══ SECTION 06: EDITOR'S SELECTION ════════════════════════════════ -->
+    <section class="pm-hh-picks-section">
+      <div class="container">
+        <div class="pm-band-head pm-reveal-up">
+          <div class="pm-accent-rule" aria-hidden="true"></div>
+          <span class="pm-section-eyebrow">Curated Highlights</span>
+          <h2 class="pm-section-heading mb-0">Editor's Selection.</h2>
+        </div>
+
+        <div class="row row-cols-1 row-cols-md-3 g-4" id="editorsSelectionGrid"></div>
+      </div>
+    </section>
+
+    <!-- ══ SECTION 07: HEALTH AWARENESS SPOTLIGHT ════════════════════════ -->
+    <section class="pm-hh-spotlight-section">
+      <div class="container">
+        <div class="row g-5 align-items-center">
+          <div class="col-12 col-lg-5 pm-reveal-up">
+            <div class="pm-story-frame">
+              <img src="assets/images/pharmacist-review.jpg" alt="Checking medicine labels and prescriptions carefully" loading="lazy">
+            </div>
+          </div>
+          <div class="col-12 col-lg-7 pm-reveal-up pm-stagger-1">
+            <span class="pm-section-eyebrow">Awareness Spotlight</span>
+            <h2 class="pm-section-heading mb-3">Small Steps. Better Everyday Awareness.</h2>
+            <p class="text-muted mb-4">
+              Taking a few extra moments to verify storage conditions, read active ingredient names, and keep home monitoring logs organized helps support safer everyday routines.
+            </p>
+            <ul class="list-unstyled d-flex flex-column gap-2 mb-4">
+              <li class="d-flex align-items-center gap-2"><i class="bi bi-check-circle-fill" style="color: var(--pm-green-deep);"></i><span>Store medicines in cool, dry locations away from bathroom steam.</span></li>
+              <li class="d-flex align-items-center gap-2"><i class="bi bi-check-circle-fill" style="color: var(--pm-green-deep);"></i><span>Match blood glucose test strips strictly to your specific meter model.</span></li>
+              <li class="d-flex align-items-center gap-2"><i class="bi bi-check-circle-fill" style="color: var(--pm-green-deep);"></i><span>Consult a qualified clinician before adjusting any prescribed routine.</span></li>
+            </ul>
+            <a href="blog-details.html?article=medicine-storage-expiry" class="btn pm-btn-green px-4 py-2">
+              Read More <i class="bi bi-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ SECTION 08: NEWSLETTER / HEALTH UPDATES ═══════════════════════ -->
+    <section class="pm-hh-newsletter-section">
+      <div class="container">
+        <div class="row g-4 align-items-center">
+          <div class="col-12 col-lg-6 pm-reveal-up">
+            <span class="pm-hero-kicker mb-2">Health Updates</span>
+            <h2 class="pm-section-heading text-white mb-2">Stay Informed. Stay Health Aware.</h2>
+            <p class="text-white text-opacity-85 mb-0">
+              Receive selected healthcare awareness articles, everyday wellness insights and updates from the Pharmacy Meridian Health Hub.
+            </p>
+          </div>
+          <div class="col-12 col-lg-6 pm-reveal-up pm-stagger-1">
+            <form id="healthHubNewsletterForm" novalidate>
+              <div class="d-flex flex-column flex-sm-row gap-2">
+                <input type="email" id="hhNewsletterEmail" class="form-control rounded-pill px-4 py-2" placeholder="name@domain.com" required aria-label="Email address">
+                <button type="submit" class="btn pm-btn-mint px-4 py-2 flex-shrink-0">Subscribe</button>
+              </div>
+              <div id="hhNewsletterFeedback" class="small mt-2"></div>
+              <p class="small text-white text-opacity-75 mt-2 mb-0">
+                Educational updates only. Subscriptions are not stored on a remote server in this static demo.
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ SECTION 09: HEALTH HUB FAQ ════════════════════════════════════ -->
+    <section id="faq" class="pm-hh-faq-section">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-12 col-lg-5 pm-reveal-up">
+            <div class="pm-accent-rule" aria-hidden="true"></div>
+            <span class="pm-section-eyebrow">Health Hub FAQ</span>
+            <h2 class="pm-section-heading mb-3">About Our Educational Articles</h2>
+            <p class="pm-section-sub">How Health Hub articles are written, referenced, and updated.</p>
+          </div>
+
+          <div class="col-12 col-lg-7 pm-reveal-up pm-stagger-1">
+            <div class="accordion pm-accordion" id="hhFaqAccordion">
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#hhFaq1" aria-expanded="true" aria-controls="hhFaq1">
+                    1. What is the Pharmacy Meridian Health Hub?
+                  </button>
+                </h3>
+                <div id="hhFaq1" class="accordion-collapse collapse show" data-bs-parent="#hhFaqAccordion">
+                  <div class="accordion-body">
+                    The Health Hub is Pharmacy Meridian's educational reading section covering medicine awareness, everyday wellness, home monitoring, baby care, hygiene, and hydration.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#hhFaq2" aria-expanded="false" aria-controls="hhFaq2">
+                    2. Are the articles intended to replace medical advice?
+                  </button>
+                </h3>
+                <div id="hhFaq2" class="accordion-collapse collapse" data-bs-parent="#hhFaqAccordion">
+                  <div class="accordion-body">
+                    No. All articles are for general educational and awareness purposes only and are not a substitute for professional medical advice, diagnosis, or treatment.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#hhFaq3" aria-expanded="false" aria-controls="hhFaq3">
+                    3. How are healthcare articles researched?
+                  </button>
+                </h3>
+                <div id="hhFaq3" class="accordion-collapse collapse" data-bs-parent="#hhFaqAccordion">
+                  <div class="accordion-body">
+                    Articles reference public health and regulatory guidance from organizations such as the WHO, NHS, CDC, FDA, and MedlinePlus, with direct source links listed at the bottom of every article.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#hhFaq4" aria-expanded="false" aria-controls="hhFaq4">
+                    4. Can I use the information to decide which medicine to take?
+                  </button>
+                </h3>
+                <div id="hhFaq4" class="accordion-collapse collapse" data-bs-parent="#hhFaqAccordion">
+                  <div class="accordion-body">
+                    No. Always consult a qualified doctor or licensed pharmacist for personal medication decisions or symptoms.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#hhFaq5" aria-expanded="false" aria-controls="hhFaq5">
+                    5. How often are articles updated?
+                  </button>
+                </h3>
+                <div id="hhFaq5" class="accordion-collapse collapse" data-bs-parent="#hhFaqAccordion">
+                  <div class="accordion-body">
+                    Each article displays both its publication date and last-updated date so readers can see when it was reviewed.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#hhFaq6" aria-expanded="false" aria-controls="hhFaq6">
+                    6. Where can I find reliable medical information?
+                  </button>
+                </h3>
+                <div id="hhFaq6" class="accordion-collapse collapse" data-bs-parent="#hhFaqAccordion">
+                  <div class="accordion-body">
+                    Every article includes direct reference links to official public health organizations (WHO, CDC, NHS, FDA, MedlinePlus), alongside consulting a healthcare professional.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ SECTION 10: FINAL CTA ═════════════════════════════════════════ -->
+    <section class="pm-hh-final-cta">
+      <div class="container">
+        <div class="pm-about-cta-box pm-reveal-up" style="background: linear-gradient(135deg, #134E2E 0%, #1E633D 100%); color: #fff; border-radius: 28px; padding: 52px 44px;">
+          <div class="row g-4 align-items-center justify-content-between">
+            <div class="col-12 col-lg-7">
+              <h2 class="pm-section-heading text-white mb-2">Stay Curious About Your Health.</h2>
+              <p class="text-white text-opacity-75 mb-0">
+                Explore more healthcare knowledge and discover information designed to support informed everyday decisions.
+              </p>
+            </div>
+            <div class="col-12 col-lg-5 d-flex flex-wrap justify-content-lg-end gap-3">
+              <a href="#latest-articles" class="btn pm-btn-mint px-4 py-2">Explore Health Articles</a>
+              <a href="categories.html" class="btn pm-btn-outline-light px-4 py-2">Browse Categories</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-container"></div>
+
+  <!-- Cart Offcanvas Drawer -->
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="cartOffcanvas" aria-labelledby="cartOffcanvasLabel">
+    <div class="offcanvas-header border-bottom">
+      <h5 class="offcanvas-title fw-bold d-flex align-items-center gap-2" id="cartOffcanvasLabel">
+        <i class="bi bi-bag" style="color: var(--pm-green-deep);"></i> Your Cart
+      </h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column">
+      <div id="cartItemsList" class="flex-grow-1 overflow-auto"></div>
+      <div class="border-top pt-3 mt-3">
+        <div class="d-flex justify-content-between small mb-2">
+          <span class="text-muted">PRESCRIPTION CHECK:</span>
+          <span id="cartPrescriptionWarning">NOT REQUIRED</span>
+        </div>
+        <div class="d-flex justify-content-between align-items-center mb-3">
+          <span class="fw-semibold">Estimated Total</span>
+          <span class="fs-5 fw-bold" id="cartEstimatedTotal">₹0</span>
+        </div>
+        <button type="button" id="cartCheckoutBtn" class="btn pm-btn-green w-100">
+          Secure Checkout <i class="bi bi-arrow-right"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/blogs-data.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/health-hub.js"></script>
+</body>
+</html>

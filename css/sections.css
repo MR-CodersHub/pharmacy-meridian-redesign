@@ -1,0 +1,240 @@
+/* ==========================================================================
+   Pharmacy Meridian — Section Spacing, Background Rhythm & Creative Transitions
+   ========================================================================== */
+
+:root {
+  --pm-surface-mint: #F1F6F2;
+  --pm-surface-cream: #F5F3EC;
+}
+
+[data-theme="dark"] {
+  --pm-surface-mint: #10241A;
+  --pm-surface-cream: #1C1F17;
+}
+
+[data-theme="dark"] .pm-band,
+[data-theme="dark"] .pm-bg-ivory,
+[data-theme="dark"] .pm-bg-white,
+[data-theme="dark"] .pm-bg-mint,
+[data-theme="dark"] .pm-bg-cream {
+  border-top: 1px solid rgba(139, 224, 170, 0.08);
+}
+
+[data-theme="dark"] .pm-prod-card,
+[data-theme="dark"] .pm-mag-side-card,
+[data-theme="dark"] .pm-article-card,
+[data-theme="dark"] .pm-srv-card,
+[data-theme="dark"] .pm-help-tile,
+[data-theme="dark"] .pm-contact-card,
+[data-theme="dark"] .pm-shortcut-card {
+  background-color: #18261F;
+  border-color: #2E4237;
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.36);
+}
+
+/* 1. Standard Generous Section Spacing */
+.pm-band {
+  position: relative;
+  padding: 96px 0;
+}
+
+.pm-band > .container {
+  position: relative;
+  z-index: 2;
+}
+
+.pm-band-head {
+  margin-bottom: 44px;
+}
+
+/* 2. Harmonious Background Alternation */
+.pm-bg-ivory {
+  background-color: var(--pm-warm-white);
+}
+
+.pm-bg-white {
+  background-color: var(--pm-white);
+}
+
+.pm-bg-mint {
+  background-color: var(--pm-surface-mint);
+}
+
+.pm-bg-cream {
+  background-color: var(--pm-surface-cream);
+}
+
+/* 3. Selective Asymmetric Rounded Corners */
+.pm-corner-tl {
+  border-top-left-radius: 64px;
+}
+
+.pm-corner-tr {
+  border-top-right-radius: 64px;
+}
+
+.pm-corner-br {
+  border-bottom-right-radius: 64px;
+}
+
+/* Subtle overlapping backdrop wrapper for asymmetric corners */
+.pm-layer-wrap-ivory {
+  background-color: var(--pm-warm-white);
+}
+
+.pm-layer-wrap-white {
+  background-color: var(--pm-white);
+}
+
+/* 4. Decorative Separator Lines & Accent Rules */
+.pm-accent-rule {
+  width: 48px;
+  height: 3px;
+  border-radius: 999px;
+  background-color: var(--pm-green-deep);
+  margin-bottom: 14px;
+  opacity: 0.85;
+}
+
+.pm-ornament-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 48px;
+}
+
+.pm-ornament-line {
+  height: 1px;
+  flex: 1;
+  max-width: 180px;
+  background: linear-gradient(90deg, transparent 0%, var(--pm-border) 50%, transparent 100%);
+}
+
+.pm-ornament-mark {
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+  background-color: var(--pm-mint-accent);
+  border: 1.5px solid var(--pm-green-deep);
+  transform: rotate(45deg);
+}
+
+/* 5. SVG Boundary Transitions (Organic Curves & Gentle Diagonals) */
+.pm-boundary-bottom {
+  padding-bottom: 128px;
+}
+
+.pm-divider-svg {
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  width: 100%;
+  height: 54px;
+  pointer-events: none;
+  z-index: 1;
+  display: block;
+}
+
+.pm-fill-white { fill: var(--pm-white); }
+.pm-fill-ivory { fill: var(--pm-warm-white); }
+.pm-fill-mint { fill: var(--pm-surface-mint); }
+.pm-fill-cream { fill: var(--pm-surface-cream); }
+
+/* Subtle low-opacity background geometric accent (behind content) */
+.pm-band-ambient-orb {
+  position: absolute;
+  width: 380px;
+  height: 380px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(19, 78, 46, 0.045) 0%, transparent 70%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.pm-orb-top-right {
+  top: -80px;
+  right: -100px;
+}
+
+.pm-orb-bottom-left {
+  bottom: -90px;
+  left: -110px;
+}
+
+/* Override showcase spacing for balanced flow after hero */
+.pm-showcase-section {
+  margin-top: 40px;
+  padding: 84px 0 118px;
+  border-bottom: none;
+}
+
+/* Responsive Spacing & Simplified Mobile Transitions */
+@media (max-width: 991.98px) {
+  .pm-band {
+    padding: 72px 0;
+  }
+
+  .pm-boundary-bottom {
+    padding-bottom: 96px;
+  }
+
+  .pm-band-head {
+    margin-bottom: 32px;
+  }
+
+  .pm-corner-tl {
+    border-top-left-radius: 44px;
+  }
+
+  .pm-corner-tr {
+    border-top-right-radius: 44px;
+  }
+
+  .pm-corner-br {
+    border-bottom-right-radius: 44px;
+  }
+
+  .pm-divider-svg {
+    height: 40px;
+  }
+
+  .pm-showcase-section {
+    padding: 64px 0 92px;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .pm-band {
+    padding: 54px 0;
+  }
+
+  .pm-boundary-bottom {
+    padding-bottom: 74px;
+  }
+
+  .pm-band-head {
+    margin-bottom: 26px;
+  }
+
+  .pm-corner-tl {
+    border-top-left-radius: 28px;
+  }
+
+  .pm-corner-tr {
+    border-top-right-radius: 28px;
+  }
+
+  .pm-corner-br {
+    border-bottom-right-radius: 28px;
+  }
+
+  .pm-divider-svg {
+    height: 28px;
+  }
+
+  .pm-showcase-section {
+    margin-top: 24px;
+    padding: 48px 0 72px;
+  }
+}

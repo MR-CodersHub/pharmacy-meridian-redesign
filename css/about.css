@@ -1,0 +1,456 @@
+/* ==========================================================================
+   Pharmacy Meridian — About Us Page (Reuses Home1 Design Tokens)
+   ========================================================================== */
+
+/* 1. Section 01: Asymmetric About Hero */
+.pm-about-hero {
+  position: relative;
+  background-color: var(--pm-warm-white);
+  padding: 72px 0 96px;
+  overflow: hidden;
+}
+
+.pm-about-hero-backdrop {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 44%;
+  height: 86%;
+  background-color: var(--pm-surface-mint);
+  border-bottom-left-radius: 84px;
+  z-index: 0;
+}
+
+.pm-about-hero > .container {
+  position: relative;
+  z-index: 2;
+}
+
+.pm-about-hero-title {
+  font-size: clamp(2.1rem, 3.8vw, 3.15rem);
+  font-weight: 700;
+  line-height: 1.14;
+  margin-bottom: 20px;
+}
+
+.pm-about-media-stack {
+  position: relative;
+  padding-bottom: 36px;
+}
+
+.pm-about-hero-img-wrap {
+  border-radius: 28px 64px 28px 28px;
+  overflow: hidden;
+  aspect-ratio: 4 / 3.2;
+  box-shadow: 0 24px 52px rgba(19, 78, 46, 0.14);
+  border: 1px solid var(--pm-border);
+}
+
+.pm-about-hero-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.pm-about-hero-inset {
+  position: absolute;
+  left: -28px;
+  bottom: 0;
+  width: 44%;
+  aspect-ratio: 4 / 3;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 4px solid var(--pm-white);
+  box-shadow: 0 18px 36px rgba(19, 78, 46, 0.16);
+  z-index: 3;
+}
+
+.pm-about-hero-inset img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Clip-path Hero Reveal */
+.pm-clip-reveal {
+  clip-path: inset(0 100% 0 0 round 28px 64px 28px 28px);
+  transition: clip-path 1.15s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.pm-clip-reveal.in {
+  clip-path: inset(0 0 0 0 round 28px 64px 28px 28px);
+}
+
+/* 2. Section 02: Our Story */
+.pm-story-section {
+  position: relative;
+  background-color: var(--pm-white);
+  padding: 104px 0;
+}
+
+.pm-story-frame {
+  border-radius: 64px 24px 24px 24px;
+  overflow: hidden;
+  aspect-ratio: 4 / 3.3;
+  border: 1px solid var(--pm-border);
+  box-shadow: 0 20px 44px rgba(19, 78, 46, 0.08);
+}
+
+.pm-story-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.pm-highlight-phrase {
+  background: linear-gradient(120deg, var(--pm-mint-accent) 0%, var(--pm-mint-soft) 100%);
+  color: var(--pm-green-deep);
+  padding: 2px 8px;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+[data-theme="dark"] .pm-highlight-phrase {
+  background: rgba(188, 229, 200, 0.16);
+  color: var(--pm-mint-bright);
+}
+
+/* 3. Section 03: Purpose / What Drives Us (Staggered Connected Pillars) */
+.pm-purpose-section {
+  position: relative;
+  background-color: var(--pm-surface-cream);
+  padding: 104px 0 128px;
+  border-top-left-radius: 72px;
+}
+
+.pm-purpose-flow-line {
+  position: relative;
+}
+
+.pm-purpose-card {
+  background-color: var(--pm-white);
+  border: 1px solid var(--pm-border);
+  border-radius: 22px;
+  padding: 32px 28px;
+  height: 100%;
+  position: relative;
+  box-shadow: 0 14px 32px rgba(19, 78, 46, 0.05);
+  transition: transform 0.3s ease, border-color 0.25s ease;
+}
+
+.pm-purpose-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--pm-green-deep);
+}
+
+.pm-purpose-num {
+  font-family: var(--pm-font-heading);
+  font-size: 2.35rem;
+  font-weight: 800;
+  line-height: 1;
+  color: var(--pm-green-deep);
+  opacity: 0.22;
+  margin-bottom: 14px;
+}
+
+@media (min-width: 992px) {
+  .pm-purpose-offset-1 { transform: translateY(0px); }
+  .pm-purpose-offset-2 { transform: translateY(26px); }
+  .pm-purpose-offset-3 { transform: translateY(52px); }
+}
+
+/* 4. Section 04: Mission & Vision Interconnected Panels */
+.pm-mv-section {
+  background-color: var(--pm-warm-white);
+  padding: 104px 0;
+  position: relative;
+}
+
+.pm-mission-panel {
+  background: linear-gradient(145deg, #134E2E 0%, #1E633D 100%);
+  color: #FFFFFF;
+  border-radius: 40px 14px 40px 40px;
+  padding: 44px 38px;
+  height: 100%;
+  box-shadow: 0 24px 48px rgba(19, 78, 46, 0.16);
+}
+
+.pm-vision-panel {
+  background-color: var(--pm-mint-soft);
+  border: 1px solid var(--pm-border);
+  border-radius: 40px 40px 40px 14px;
+  padding: 44px 38px;
+  height: 100%;
+  box-shadow: 0 18px 40px rgba(19, 78, 46, 0.06);
+}
+
+/* 5. Section 05: Our Healthcare Approach (4-Stage Connected Journey) */
+.pm-approach-section {
+  background-color: var(--pm-white);
+  padding: 104px 0;
+  position: relative;
+}
+
+.pm-approach-track {
+  position: relative;
+}
+
+.pm-approach-svg-line {
+  position: absolute;
+  top: 26px;
+  left: 8%;
+  width: 84%;
+  height: 44px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.pm-approach-step {
+  position: relative;
+  z-index: 1;
+  background-color: var(--pm-warm-white);
+  border: 1px solid var(--pm-border);
+  border-radius: 20px;
+  padding: 28px 22px;
+  height: 100%;
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.pm-approach-step:hover {
+  transform: translateY(-4px);
+  border-color: var(--pm-green-deep);
+}
+
+.pm-approach-num {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background-color: var(--pm-green-deep);
+  color: var(--pm-mint-accent);
+  font-family: var(--pm-font-heading);
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 18px;
+  box-shadow: 0 8px 18px rgba(19, 78, 46, 0.16);
+}
+
+/* 6. Section 06: Core Values Asymmetric Bento */
+.pm-values-section {
+  background-color: var(--pm-surface-mint);
+  padding: 104px 0;
+  border-top-right-radius: 72px;
+}
+
+.pm-value-featured {
+  background-color: var(--pm-green-deep);
+  color: #FFFFFF;
+  border-radius: 24px;
+  padding: 36px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.pm-value-card {
+  background-color: var(--pm-white);
+  border: 1px solid var(--pm-border);
+  border-radius: 22px;
+  padding: 28px;
+  height: 100%;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.pm-value-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 32px rgba(19, 78, 46, 0.08);
+}
+
+/* 7. Section 07: How Our Services Connect */
+.pm-connect-section {
+  background-color: var(--pm-warm-white);
+  padding: 104px 0;
+}
+
+.pm-connect-card {
+  background-color: var(--pm-white);
+  border: 1px solid var(--pm-border);
+  border-radius: 24px;
+  overflow: hidden;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.28s ease, box-shadow 0.28s ease;
+}
+
+.pm-connect-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 18px 36px rgba(19, 78, 46, 0.09);
+}
+
+.pm-connect-img {
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  position: relative;
+}
+
+.pm-connect-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.45s ease;
+}
+
+.pm-connect-card:hover .pm-connect-img img {
+  transform: scale(1.05);
+}
+
+/* 8. Section 08: What Makes Our Approach Different */
+.pm-diff-section {
+  background-color: var(--pm-white);
+  padding: 104px 0;
+}
+
+.pm-diff-strip {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 18px 22px;
+  border-radius: 16px;
+  background-color: var(--pm-warm-white);
+  border: 1px solid var(--pm-border);
+  transition: transform 0.22s ease, border-color 0.22s ease;
+}
+
+.pm-diff-strip:hover {
+  transform: translateX(6px);
+  border-color: var(--pm-green-deep);
+}
+
+/* 9. Section 09: Responsible Healthcare Commitment */
+.pm-resp-section {
+  background-color: var(--pm-surface-cream);
+  padding: 104px 0;
+  border-bottom-right-radius: 72px;
+}
+
+.pm-resp-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+/* 10. Section 10: Brand Experience / Our Promise */
+.pm-promise-section {
+  position: relative;
+  min-height: 480px;
+  display: flex;
+  align-items: center;
+  padding: 96px 0;
+  overflow: hidden;
+  background-color: var(--pm-green-deep);
+}
+
+.pm-promise-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.34;
+}
+
+.pm-promise-panel {
+  position: relative;
+  z-index: 2;
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(12px);
+  border-radius: 28px;
+  padding: 48px;
+  max-width: 680px;
+  box-shadow: 0 28px 60px rgba(0, 0, 0, 0.24);
+}
+
+[data-theme="dark"] .pm-promise-panel {
+  background: rgba(24, 33, 28, 0.94);
+}
+
+/* 11. Section 11: Final CTA */
+.pm-about-cta-section {
+  background: linear-gradient(180deg, var(--pm-warm-white) 0%, var(--pm-warm-white) 50%, var(--pm-white) 50%, var(--pm-white) 100%);
+  padding: 80px 0 64px;
+}
+
+.pm-about-cta-box {
+  background: linear-gradient(135deg, #134E2E 0%, #1E633D 100%);
+  color: #FFFFFF;
+  border-radius: 28px;
+  padding: 52px 44px;
+  box-shadow: 0 24px 52px rgba(19, 78, 46, 0.18);
+}
+
+/* Responsive */
+@media (max-width: 991.98px) {
+  .pm-about-hero-backdrop {
+    width: 100%;
+    height: 45%;
+    top: auto;
+    bottom: 0;
+    border-bottom-left-radius: 0;
+    border-top-left-radius: 48px;
+  }
+
+  .pm-about-hero-inset {
+    left: 12px;
+    width: 48%;
+  }
+
+  .pm-purpose-section,
+  .pm-values-section,
+  .pm-resp-section {
+    border-radius: 36px 0 0 0;
+  }
+
+  .pm-purpose-section,
+  .pm-story-section,
+  .pm-mv-section,
+  .pm-approach-section,
+  .pm-values-section,
+  .pm-connect-section,
+  .pm-diff-section,
+  .pm-resp-section {
+    padding: 72px 0;
+  }
+
+  .pm-promise-panel,
+  .pm-about-cta-box {
+    padding: 32px 24px;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .pm-about-hero {
+    padding: 48px 0 64px;
+  }
+
+  .pm-about-hero-inset {
+    display: none;
+  }
+
+  .pm-mission-panel,
+  .pm-vision-panel {
+    padding: 28px 22px;
+    border-radius: 24px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pm-clip-reveal {
+    clip-path: none !important;
+    transition: none !important;
+  }
+}

@@ -1,0 +1,113 @@
+<!-- Reusable Pharmacy Meridian Ecommerce Header -->
+<!-- Announcement Bar (scrolls away normally) -->
+<div class="pm-announce-bar">
+  <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
+    <div class="d-flex align-items-center gap-2">
+      <i class="bi bi-shield-check"></i>
+      <span>Licensed Online Pharmacy · Reg. No. MP-2291</span>
+    </div>
+    <div class="d-none d-md-flex align-items-center gap-3">
+      <span><i class="bi bi-truck me-1"></i>Free Express Dispatch Under 4 Hours</span>
+      <span class="opacity-50">|</span>
+      <span><i class="bi bi-clipboard2-check me-1"></i>100% Pharmacist Reviewed</span>
+    </div>
+  </div>
+</div>
+
+<!-- Sticky Main Navigation Bar (6 Finalized Pages) -->
+<header class="pm-main-header sticky-top" id="pmNavbar">
+  <nav class="navbar navbar-expand-xl py-2" aria-label="Main navigation">
+    <div class="container">
+      <!-- Brand Logo -->
+      <a class="navbar-brand pm-logo d-flex align-items-center gap-2" href="index.html">
+        <span class="pm-logo-mark" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+            <path d="M12 4v16M4 12h16" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span>Pharmacy <strong>Meridian</strong></span>
+      </a>
+
+      <!-- Mobile Quick Controls -->
+      <div class="d-flex align-items-center gap-2 d-xl-none">
+        <button class="pm-hdr-icon-btn" type="button" aria-label="Toggle dark/light mode" data-theme-toggle>
+          <i class="bi bi-moon" data-theme-icon></i>
+        </button>
+        <button class="pm-hdr-icon-btn position-relative" type="button" aria-label="Saved wishlist" data-wishlist-trigger>
+          <i class="bi bi-heart"></i>
+          <span class="pm-cart-badge" data-wishlist-badge>0</span>
+        </button>
+        <button class="pm-hdr-icon-btn position-relative" type="button" aria-label="Open cart" data-cart-trigger>
+          <i class="bi bi-bag"></i>
+          <span class="pm-cart-badge" data-cart-badge>0</span>
+        </button>
+        <button class="navbar-toggler border-0 text-white" type="button" data-bs-toggle="collapse" data-bs-target="#pmNavbarCollapse" aria-controls="pmNavbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
+          <i class="bi bi-list fs-4"></i>
+        </button>
+      </div>
+
+      <!-- 6 Finalized Navigation Links (Centered) + Right Utility Controls -->
+      <div class="collapse navbar-collapse" id="pmNavbarCollapse">
+        <ul class="navbar-nav mx-auto align-items-xl-center gap-xl-1">
+          <li class="nav-item">
+            <a class="nav-link pm-nav-item" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link pm-nav-item" href="about.html">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link pm-nav-item" href="categories.html">Categories</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link pm-nav-item" href="services.html">Healthcare Services</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link pm-nav-item" href="health-hub.html">Health Hub</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link pm-nav-item" href="contact.html">Contact</a>
+          </li>
+        </ul>
+
+        <!-- Right Corner Controls (Theme Toggle, Wishlist, Cart, Profile) -->
+        <div class="d-none d-xl-flex align-items-center gap-2 ms-auto">
+          <button class="pm-hdr-icon-btn" id="themeToggleBtn" type="button" aria-label="Toggle dark/light mode" title="Toggle dark/light mode" data-theme-toggle>
+            <i class="bi bi-moon" data-theme-icon></i>
+          </button>
+
+          <button class="pm-hdr-icon-btn position-relative" id="wishlistTriggerBtn" type="button" aria-label="Saved wishlist" title="Saved Wishlist" data-wishlist-trigger>
+            <i class="bi bi-heart"></i>
+            <span class="pm-cart-badge" id="wishlistCountBadge" data-wishlist-badge>0</span>
+          </button>
+
+          <button class="pm-hdr-icon-btn position-relative" id="cartTriggerBtn" type="button" aria-label="Open shopping cart" data-cart-trigger>
+            <i class="bi bi-bag"></i>
+            <span class="pm-cart-badge" data-cart-badge>0</span>
+          </button>
+
+          <div class="dropdown">
+            <button class="pm-hdr-icon-btn" id="accountDropdownBtn" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Account">
+              <i class="bi bi-person"></i>
+            </button>
+            <ul class="dropdown-menu dropdown-menu-end pm-dropdown-menu" id="accountDropdownMenu">
+              <li class="px-3 py-2 border-bottom" id="accountGuestHeader">
+                <span class="d-block small text-muted">Pharmacy Meridian</span>
+                <strong class="small">Guest Account</strong>
+              </li>
+              <li class="px-3 py-2 border-bottom d-none" id="accountUserHeader">
+                <span class="d-block small text-muted" id="accountUserRole">USER</span>
+                <strong class="small" id="accountUserName">Customer</strong>
+              </li>
+              <li id="accountGuestLinks">
+                <a class="dropdown-item" href="contact.html">Sign In / Account Help</a>
+              </li>
+              <li id="accountUserLinks" class="d-none">
+                <button class="dropdown-item text-danger" type="button" id="navbarLogoutBtn">Sign Out</button>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+</header>

@@ -1,0 +1,56 @@
+/* ==========================================================================
+   Pharmacy Meridian — Responsive Breakpoints
+   ========================================================================== */
+
+@media (max-width: 1199.98px) {
+  .pm-hero-side-img {
+    width: 34%;
+  }
+}
+
+@media (max-width: 991.98px) {
+  .pm-section {
+    padding: 44px 0;
+  }
+
+  .pm-hero-banner {
+    min-height: 360px;
+    padding: 44px 20px 80px;
+  }
+
+  .pm-hero-side-img {
+    display: none;
+  }
+
+  .pm-trust-strip-wrap {
+    margin-top: -36px;
+  }
+
+  .pm-testimonial-banner {
+    padding: 28px 22px;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .pm-section {
+    padding: 36px 0;
+  }
+
+  .pm-hero-banner {
+    border-radius: 16px;
+    padding: 34px 18px;
+  }
+
+  .pm-trust-strip {
+    padding: 16px;
+  }
+
+  .pm-promo-card {
+    padding: 20px;
+  }
+
+  .pm-promo-img-sm {
+    width: 104px;
+    height: 104px;
+  }
+}

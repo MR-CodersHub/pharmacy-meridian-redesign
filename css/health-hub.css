@@ -1,0 +1,545 @@
+/* ==========================================================================
+   Pharmacy Meridian — Health Hub Editorial Magazine Styles
+   ========================================================================== */
+
+/* 1. Section 01: Premium Healthcare Editorial Magazine Hero */
+.pm-hh-hero {
+  position: relative;
+  background-color: var(--pm-warm-white);
+  padding: 64px 0 112px;
+  overflow: hidden;
+  border-bottom: 1px solid var(--pm-border);
+}
+
+.pm-hh-editorial-band {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 34%;
+  height: 100%;
+  background: linear-gradient(180deg, var(--pm-green-deep) 0%, #0E3A22 100%);
+  z-index: 0;
+  pointer-events: none;
+}
+
+.pm-hh-vertical-label {
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  writing-mode: vertical-rl;
+  transform: translateY(-50%) rotate(180deg);
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  color: var(--pm-text-muted);
+  white-space: nowrap;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.pm-hh-masthead {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.pm-hh-masthead-line {
+  width: 36px;
+  height: 2px;
+  background: var(--pm-green-deep);
+  display: inline-block;
+}
+
+.pm-hh-hero-title {
+  font-size: clamp(2.25rem, 3.85vw, 3.35rem);
+  font-weight: 800;
+  line-height: 1.09;
+  letter-spacing: -0.02em;
+  margin-bottom: 20px;
+}
+
+.pm-hh-stagger-1 {
+  animation: pmHhTextRise 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.08s both;
+}
+.pm-hh-stagger-2 {
+  animation: pmHhTextRise 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.18s both;
+}
+.pm-hh-stagger-3 {
+  animation: pmHhTextRise 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.28s both;
+}
+.pm-hh-stagger-4 {
+  animation: pmHhTextRise 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.38s both;
+}
+
+.pm-hh-editorial-footer {
+  max-width: 490px;
+  padding-top: 14px;
+  border-top: 1px solid var(--pm-border);
+}
+
+.pm-hh-reading-track {
+  width: 100%;
+  height: 3px;
+  background: rgba(19, 78, 46, 0.12);
+  border-radius: 999px;
+  overflow: hidden;
+  margin-bottom: 12px;
+}
+
+.pm-hh-reading-bar {
+  display: block;
+  width: 38%;
+  height: 100%;
+  background: linear-gradient(90deg, var(--pm-green-deep), var(--pm-mint-bright));
+  border-radius: 999px;
+  animation: pmHhReadingSweep 4.5s ease-in-out infinite alternate;
+}
+
+.pm-hh-markers {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  font-size: 0.78rem;
+  color: var(--pm-text-muted);
+}
+
+.pm-hh-markers strong {
+  color: var(--pm-green-deep);
+  margin-right: 4px;
+}
+
+/* Magazine Cover Composition */
+.pm-hh-cover-composition {
+  position: relative;
+  padding-left: 28px;
+  padding-bottom: 52px;
+}
+
+.pm-hh-cover-frame {
+  position: absolute;
+  top: 22px;
+  right: -12px;
+  bottom: 72px;
+  left: 48px;
+  border: 1.5px solid rgba(255, 255, 255, 0.28);
+  border-radius: 20px 64px 20px 20px;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.pm-hh-cover-photo {
+  position: relative;
+  aspect-ratio: 4 / 3.9;
+  border-radius: 16px 64px 16px 16px;
+  overflow: hidden;
+  border: 3px solid var(--pm-white);
+  box-shadow: 0 28px 60px rgba(10, 38, 22, 0.24);
+  z-index: 2;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+  animation: pmHhClipReveal 1s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.pm-hh-cover-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.pm-hh-issue-tag {
+  position: absolute;
+  top: 18px;
+  left: 18px;
+  background: rgba(19, 78, 46, 0.9);
+  color: #ffffff;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 6px 12px;
+  border-radius: 999px;
+}
+
+/* Overlapping Featured-Article Info Panel */
+.pm-hh-cover-panel {
+  position: relative;
+  margin: -116px auto 0 0;
+  max-width: 410px;
+  background: var(--pm-white);
+  border: 1px solid var(--pm-border);
+  border-radius: 20px;
+  padding: 20px 22px;
+  box-shadow: 0 24px 52px rgba(10, 38, 22, 0.16);
+  z-index: 3;
+  animation: pmHhPanelSlide 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.25s both;
+}
+
+.pm-hh-panel-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.pm-hh-panel-num {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: #ffffff;
+  background: var(--pm-green-deep);
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+
+.pm-hh-panel-cat {
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--pm-green-deep);
+}
+
+.pm-hh-panel-time {
+  margin-left: auto;
+  font-size: 0.75rem;
+  color: var(--pm-text-muted);
+}
+
+.pm-hh-panel-title {
+  font-size: 1.15rem;
+  font-weight: 700;
+  line-height: 1.28;
+  margin-bottom: 8px;
+  color: var(--pm-text-dark);
+}
+
+.pm-hh-panel-excerpt {
+  font-size: 0.84rem;
+  color: var(--pm-text-muted);
+  line-height: 1.5;
+  margin-bottom: 12px;
+}
+
+.pm-hh-read-link {
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--pm-green-deep);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  transition: gap 0.2s ease;
+}
+
+.pm-hh-read-link:hover {
+  gap: 9px;
+  color: var(--pm-green-mid);
+}
+
+/* Asymmetric Editorial Bottom Transition */
+.pm-hh-hero-bottom {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 36px;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.pm-hh-bottom-step {
+  width: 66%;
+  height: 100%;
+  background: var(--pm-white);
+  border-top: 1px solid var(--pm-border);
+  border-top-right-radius: 36px;
+}
+
+@keyframes pmHhClipReveal {
+  from {
+    opacity: 0;
+    clip-path: inset(0 0 100% 0 round 16px 64px 16px 16px);
+  }
+  to {
+    opacity: 1;
+    clip-path: inset(0 0 0 0 round 16px 64px 16px 16px);
+  }
+}
+
+@keyframes pmHhTextRise {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pmHhPanelSlide {
+  from {
+    opacity: 0;
+    transform: translateX(-18px) translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0) translateY(0);
+  }
+}
+
+@keyframes pmHhReadingSweep {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(155%);
+  }
+}
+
+@media (max-width: 991.98px) {
+  .pm-hh-hero {
+    padding: 48px 0 76px;
+  }
+  .pm-hh-editorial-band {
+    width: 100%;
+    height: 220px;
+    top: auto;
+    bottom: 0;
+  }
+  .pm-hh-cover-composition {
+    padding-left: 0;
+    padding-bottom: 0;
+  }
+  .pm-hh-cover-frame {
+    display: none;
+  }
+  .pm-hh-cover-photo {
+    aspect-ratio: 16 / 10;
+    border-radius: 20px;
+  }
+  .pm-hh-cover-panel {
+    margin: 16px 0 0;
+    max-width: 100%;
+  }
+  .pm-hh-bottom-step {
+    width: 82%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pm-hh-stagger-1,
+  .pm-hh-stagger-2,
+  .pm-hh-stagger-3,
+  .pm-hh-stagger-4,
+  .pm-hh-reading-bar,
+  .pm-hh-cover-photo,
+  .pm-hh-cover-panel {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* 2. Section 02: Health Topics Navigation */
+.pm-hh-topics-section {
+  background-color: var(--pm-white);
+  padding: 88px 0;
+}
+
+.pm-topic-pill {
+  background-color: var(--pm-warm-white);
+  border: 1px solid var(--pm-border);
+  border-radius: 16px;
+  padding: 14px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  text-align: left;
+  color: var(--pm-charcoal);
+  transition: transform 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.pm-topic-pill:hover {
+  transform: translateY(-2px);
+  border-color: var(--pm-green-deep);
+}
+
+.pm-topic-pill.active {
+  background-color: var(--pm-green-deep);
+  border-color: var(--pm-green-deep);
+  color: #FFFFFF;
+}
+
+.pm-topic-pill.active .text-muted {
+  color: rgba(255, 255, 255, 0.78) !important;
+}
+
+/* 3. Section 03: Featured Read */
+.pm-hh-featured-section {
+  background-color: var(--pm-surface-cream);
+  padding: 96px 0;
+  border-top-left-radius: 72px;
+}
+
+.pm-hh-featured-card {
+  background-color: var(--pm-white);
+  border: 1px solid var(--pm-border);
+  border-radius: 28px;
+  overflow: hidden;
+  box-shadow: 0 20px 48px rgba(19, 78, 46, 0.08);
+}
+
+.pm-hh-featured-img {
+  height: 100%;
+  min-height: 360px;
+  overflow: hidden;
+}
+
+.pm-hh-featured-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.pm-hh-featured-card:hover .pm-hh-featured-img img {
+  transform: scale(1.04);
+}
+
+/* 4. Section 04: Latest Articles Gallery */
+.pm-hh-articles-section {
+  background-color: var(--pm-warm-white);
+  padding: 96px 0;
+}
+
+.pm-article-card {
+  background-color: var(--pm-white);
+  border: 1px solid var(--pm-border);
+  border-radius: 22px;
+  overflow: hidden;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s ease;
+}
+
+.pm-article-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 18px 38px rgba(19, 78, 46, 0.1);
+}
+
+.pm-article-img {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background-color: var(--pm-neutral);
+}
+
+.pm-article-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.45s ease;
+}
+
+.pm-article-card:hover .pm-article-img img {
+  transform: scale(1.05);
+}
+
+.pm-article-topic-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: rgba(255, 255, 255, 0.94);
+  color: var(--pm-green-deep);
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+  z-index: 2;
+}
+
+.pm-article-body {
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+/* 5. Section 05: Browse by Health Topics Gallery */
+.pm-hh-gallery-section {
+  background-color: var(--pm-white);
+  padding: 96px 0;
+}
+
+/* 6. Section 06: Editor's Selection */
+.pm-hh-picks-section {
+  background-color: var(--pm-surface-mint);
+  padding: 96px 0;
+  border-top-right-radius: 72px;
+}
+
+/* 7. Section 07: Health Awareness Spotlight */
+.pm-hh-spotlight-section {
+  background-color: var(--pm-warm-white);
+  padding: 96px 0;
+}
+
+/* 8. Section 08: Newsletter */
+.pm-hh-newsletter-section {
+  background: linear-gradient(135deg, #134E2E 0%, #1E633D 100%);
+  color: #FFFFFF;
+  padding: 84px 0;
+}
+
+/* 9. Section 09: FAQ */
+.pm-hh-faq-section {
+  background-color: var(--pm-white);
+  padding: 96px 0;
+}
+
+/* 10. Section 10: Final CTA */
+.pm-hh-final-cta {
+  background-color: var(--pm-warm-white);
+  padding: 72px 0 64px;
+}
+
+@media (max-width: 991.98px) {
+  .pm-hh-hero-shape {
+    width: 100%;
+    height: 44%;
+    top: auto;
+    bottom: 0;
+    border-bottom-left-radius: 0;
+    border-top-left-radius: 48px;
+  }
+
+  .pm-hh-hero-inset {
+    left: 12px;
+  }
+
+  .pm-hh-featured-section,
+  .pm-hh-picks-section {
+    border-radius: 36px 0 0 0;
+  }
+
+  .pm-hh-topics-section,
+  .pm-hh-featured-section,
+  .pm-hh-articles-section,
+  .pm-hh-gallery-section,
+  .pm-hh-picks-section,
+  .pm-hh-spotlight-section,
+  .pm-hh-faq-section {
+    padding: 64px 0;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .pm-hh-hero-inset {
+    display: none;
+  }
+}
